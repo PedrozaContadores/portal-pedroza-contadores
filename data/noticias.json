@@ -1,20 +1,362 @@
 [
   {
-    "id": "auto-agencia-brasil-economia-24b8d991",
-    "slug": "brb-confirma-acordo-de-confidencialidade-com-a-caixa-24b8d991",
-    "titulo": "BRB confirma acordo de confidencialidade com a Caixa",
-    "resumo": "O Banco de Brasília (BRB) informou ao mercado que firmou, em 23 de novembro de 2026, um acordo de confidencialidade de caráter preparatório com a Caixa Econômica Federal para viabilizar o compartilhamento de informações voltadas à avaliação de potenciais alternativas de investimento ou parceria financeira que contribuam para o fortalecimento econômico-financ",
-    "categoria": "Economia",
-    "data": "2026-12-01",
-    "atualizado": "2026-12-02",
+    "id": "auto-cfc-d4ffd7ba",
+    "slug": "contabilidade-ganha-destaque-no-mercado-e-abre-caminho-para-carreiras-co-d4ffd7ba",
+    "titulo": "Contabilidade ganha destaque no mercado e abre caminho para carreiras com salários de até R$ 93,5 mil em 2027",
+    "resumo": "Levantamento aponta diretor financeiro entre os cargos mais bem remunerados do país; tecnologia, qualificação e visão estratégica ampliam oportunidades para profissionais da área A contabilidade está entre as áreas profissionais de destaque para 2027. De acordo com o Guia Salarial 2027, elaborado pela consultoria de recrutamento e seleção Robert Half, o carg",
+    "categoria": "Contabilidade",
+    "data": "2026-12-03",
+    "atualizado": "2026-12-03",
+    "imagem": "../../assets/images/noticia-reforma.jpg",
+    "fonte": "CFC",
+    "autor": "Conselho Federal de Contabilidade",
+    "tipo": "automático",
+    "destaque": false,
+    "url_fonte": "https://cfc.org.br/noticias/contabilidade-ganha-destaque-no-mercado-e-abre-caminho-para-carreiras-com-salarios-de-ate-r-935-mil-em-2027/",
+    "conteudo": [
+      "Levantamento aponta diretor financeiro entre os cargos mais bem remunerados do país; tecnologia, qualificação e visão estratégica ampliam oportunidades para profissionais da área A contabilidade está entre as áreas profissionais de destaque para 2027. De acordo com o Guia Salarial 2027, elaborado pela consultoria de recrutamento e seleção Robert Half, o carg",
+      "Esta é uma síntese automática. Consulte a publicação original para ler o conteúdo completo."
+    ]
+  },
+  {
+    "id": "auto-agencia-brasil-economia-6d617e1f",
+    "slug": "saque-aniversario-fgts-2027-veja-calendario-completo-e-valores-6d617e1f",
+    "titulo": "Saque-aniversário FGTS 2027: veja calendário completo e valores",
+    "resumo": "A Caixa Econômica Federal divulgou o calendário do saque-aniversário do FGTS 2027. Os trabalhadores que aderiram à modalidade já podem consultar as datas de liberação do dinheiro e se programar para retirar parte do saldo disponível no Fundo de Garantia do Tempo de Serviço. O saque-aniversário permite retirar anualmente uma parcela do FGTS, de acordo com o m",
+    "categoria": "Trabalhista",
+    "data": "2026-12-03",
+    "atualizado": "2026-12-03",
     "imagem": "../../assets/images/noticia-simples.jpg",
     "fonte": "Agencia Brasil",
     "autor": "Agencia Brasil - Economia",
     "tipo": "automático",
     "destaque": false,
-    "url_fonte": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brb-confirma-acordo-de-confidencialidade-com-caixa",
+    "url_fonte": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/saque-aniversario-fgts-2027-veja-calendario-completo-e-valores",
     "conteudo": [
-      "O Banco de Brasília (BRB) informou ao mercado que firmou, em 23 de novembro de 2026, um acordo de confidencialidade de caráter preparatório com a Caixa Econômica Federal para viabilizar o compartilhamento de informações voltadas à avaliação de potenciais alternativas de investimento ou parceria financeira que contribuam para o fortalecimento econômico-financ",
+      "A Caixa Econômica Federal divulgou o calendário do saque-aniversário do FGTS 2027. Os trabalhadores que aderiram à modalidade já podem consultar as datas de liberação do dinheiro e se programar para retirar parte do saldo disponível no Fundo de Garantia do Tempo de Serviço. O saque-aniversário permite retirar anualmente uma parcela do FGTS, de acordo com o m",
+      "Esta é uma síntese automática. Consulte a publicação original para ler o conteúdo completo."
+    ]
+  },
+  {
+    "id": "auto-agencia-brasil-economia-ae5e73a9",
+    "slug": "veja-quem-tem-direito-ao-decimo-terceiro-salario-ae5e73a9",
+    "titulo": "Veja quem tem direito ao décimo terceiro salário",
+    "resumo": "O décimo terceiro salário, também conhecido como gratificação natalina, é um direito assegurado aos trabalhadores urbanos, rurais e domésticos. Foi instituído em 1962 e corresponde a uma gratificação anual, cujo valor pode ser de um salário integral ou proporcional ao tempo de serviço ao longo do ano. O trabalhador que esteve empregado durante todo o ano tem",
+    "categoria": "Trabalhista",
+    "data": "2026-12-03",
+    "atualizado": "2026-12-03",
+    "imagem": "../../assets/images/noticia-simples.jpg",
+    "fonte": "Agencia Brasil",
+    "autor": "Agencia Brasil - Economia",
+    "tipo": "automático",
+    "destaque": false,
+    "url_fonte": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/veja-quem-tem-direito-ao-decimo-terceiro-salario",
+    "conteudo": [
+      "O décimo terceiro salário, também conhecido como gratificação natalina, é um direito assegurado aos trabalhadores urbanos, rurais e domésticos. Foi instituído em 1962 e corresponde a uma gratificação anual, cujo valor pode ser de um salário integral ou proporcional ao tempo de serviço ao longo do ano. O trabalhador que esteve empregado durante todo o ano tem",
+      "Esta é uma síntese automática. Consulte a publicação original para ler o conteúdo completo."
+    ]
+  },
+  {
+    "id": "auto-cfc-f694df72",
+    "slug": "atuacao-do-cfc-fortalece-a-valorizacao-dos-profissionais-da-contabilidad-f694df72",
+    "titulo": "Atuação do CFC fortalece a valorização dos profissionais da contabilidade na reforma tributária",
+    "resumo": "Ato conjunto da Receita Federal e do Comitê Gestor do IBS valoriza a atuação dos profissionais da contabilidade, resguarda os limites de suas responsabilidades e fortalece o protagonismo do CFC nas decisões sobre a reforma tributária Os profissionais da contabilidade conquistaram importante reconhecimento de sua atuação na reforma tributária do consumo. O at",
+    "categoria": "Fiscal",
+    "data": "2026-12-02",
+    "atualizado": "2026-12-03",
+    "imagem": "../../assets/images/noticia-reforma.jpg",
+    "fonte": "CFC",
+    "autor": "Conselho Federal de Contabilidade",
+    "tipo": "automático",
+    "destaque": false,
+    "url_fonte": "https://cfc.org.br/noticias/atuacao-do-cfc-fortalece-a-valorizacao-dos-profissionais-da-contabilidade-na-reforma-tributaria/",
+    "conteudo": [
+      "Ato conjunto da Receita Federal e do Comitê Gestor do IBS valoriza a atuação dos profissionais da contabilidade, resguarda os limites de suas responsabilidades e fortalece o protagonismo do CFC nas decisões sobre a reforma tributária Os profissionais da contabilidade conquistaram importante reconhecimento de sua atuação na reforma tributária do consumo. O at",
+      "Esta é uma síntese automática. Consulte a publicação original para ler o conteúdo completo."
+    ]
+  },
+  {
+    "id": "auto-cfc-592c2c7c",
+    "slug": "cfc-defende-valorizacao-dos-peritos-contabeis-e-fortalecimento-da-segura-592c2c7c",
+    "titulo": "CFC defende valorização dos peritos contábeis e fortalecimento da segurança jurídica em conferência nacional",
+    "resumo": "A ampliação do reconhecimento dos peritos contábeis pelo Poder Judiciário, o investimento em qualificação profissional e o fortalecimento da perícia como instrumento de segurança jurídica marcaram a abertura da Conferência Nacional de Perícia Contábil, na manhã desta quarta-feira (2), em Brasília (DF). Realizado pela Fundação Brasileira de Contabilidade (FBC",
+    "categoria": "Contabilidade",
+    "data": "2026-12-02",
+    "atualizado": "2026-12-03",
+    "imagem": "../../assets/images/noticia-reforma.jpg",
+    "fonte": "CFC",
+    "autor": "Conselho Federal de Contabilidade",
+    "tipo": "automático",
+    "destaque": false,
+    "url_fonte": "https://cfc.org.br/noticias/cfc-defende-valorizacao-dos-peritos-contabeis-e-fortalecimento-da-seguranca-juridica-em-conferencia-nacional/",
+    "conteudo": [
+      "A ampliação do reconhecimento dos peritos contábeis pelo Poder Judiciário, o investimento em qualificação profissional e o fortalecimento da perícia como instrumento de segurança jurídica marcaram a abertura da Conferência Nacional de Perícia Contábil, na manhã desta quarta-feira (2), em Brasília (DF). Realizado pela Fundação Brasileira de Contabilidade (FBC",
+      "Esta é uma síntese automática. Consulte a publicação original para ler o conteúdo completo."
+    ]
+  },
+  {
+    "id": "auto-cfc-bcebddd4",
+    "slug": "cfc-publica-nova-norma-sobre-ativos-mantidos-para-venda-e-operacoes-desc-bcebddd4",
+    "titulo": "CFC publica nova norma sobre ativos mantidos para venda e operações descontinuadas no setor público",
+    "resumo": "O Conselho Federal de Contabilidade (CFC) publicou a Norma Brasileira de Contabilidade Técnica Aplicada ao Setor Público (NBC TSP) 36 – Ativo Não Circulante Mantido para Venda e Operação Descontinuada. O normativo foi divulgado no Diário Oficial da União (DOU) de 27 de novembro de 2026 e tem entrada em vigor prevista para 1º de janeiro de 2027. Elaborada em ",
+    "categoria": "Contabilidade",
+    "data": "2026-12-02",
+    "atualizado": "2026-12-03",
+    "imagem": "../../assets/images/noticia-reforma.jpg",
+    "fonte": "CFC",
+    "autor": "Conselho Federal de Contabilidade",
+    "tipo": "automático",
+    "destaque": false,
+    "url_fonte": "https://cfc.org.br/noticias/cfc-publica-nova-norma-sobre-ativos-mantidos-para-venda-e-operacoes-descontinuadas-no-setor-publico/",
+    "conteudo": [
+      "O Conselho Federal de Contabilidade (CFC) publicou a Norma Brasileira de Contabilidade Técnica Aplicada ao Setor Público (NBC TSP) 36 – Ativo Não Circulante Mantido para Venda e Operação Descontinuada. O normativo foi divulgado no Diário Oficial da União (DOU) de 27 de novembro de 2026 e tem entrada em vigor prevista para 1º de janeiro de 2027. Elaborada em ",
+      "Esta é uma síntese automática. Consulte a publicação original para ler o conteúdo completo."
+    ]
+  },
+  {
+    "id": "auto-agencia-brasil-economia-aaa07263",
+    "slug": "durigan-dividira-com-trabuco-decisoes-sobre-nova-pec-fiscal-aaa07263",
+    "titulo": "Durigan dividirá com Trabuco decisões sobre nova PEC fiscal",
+    "resumo": "O futuro titular do Ministério da Fazenda, Luiz Carlos Trabuco, participará de todas as decisões da equipe econômica até o fim do ano, disse nesta quarta-feira (2) o atual ocupante da pasta, Dario Durigan. As discussões incluem a elaboração de uma Proposta de Emenda à Constituição (PEC) com novas medidas de ajuste fiscal. A declaração foi feita no fim da man",
+    "categoria": "Economia",
+    "data": "2026-12-02",
+    "atualizado": "2026-12-03",
+    "imagem": "../../assets/images/noticia-simples.jpg",
+    "fonte": "Agencia Brasil",
+    "autor": "Agencia Brasil - Economia",
+    "tipo": "automático",
+    "destaque": false,
+    "url_fonte": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/durigan-dividira-com-trabuco-decisoes-sobre-nova-pec-fiscal",
+    "conteudo": [
+      "O futuro titular do Ministério da Fazenda, Luiz Carlos Trabuco, participará de todas as decisões da equipe econômica até o fim do ano, disse nesta quarta-feira (2) o atual ocupante da pasta, Dario Durigan. As discussões incluem a elaboração de uma Proposta de Emenda à Constituição (PEC) com novas medidas de ajuste fiscal. A declaração foi feita no fim da man",
+      "Esta é uma síntese automática. Consulte a publicação original para ler o conteúdo completo."
+    ]
+  },
+  {
+    "id": "auto-agencia-brasil-economia-b16fd1f3",
+    "slug": "erros-de-boa-fe-na-reforma-tributaria-nao-terao-multa-diz-receita-b16fd1f3",
+    "titulo": "Erros de boa-fé na reforma tributária não terão multa, diz Receita",
+    "resumo": "As empresas que cometerem erros de boa-fé na transição da reforma tributária não sofrerão punições em 2027. A Receita Federal e o Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) regulamentaram o Programa Nacional de Conformidade Tributária (PNCT). A medida consta de ato conjunto da Receita e do CGIBS publicado no Diário Oficial da União nesta quarta-f",
+    "categoria": "Fiscal",
+    "data": "2026-12-02",
+    "atualizado": "2026-12-03",
+    "imagem": "../../assets/images/noticia-simples.jpg",
+    "fonte": "Agencia Brasil",
+    "autor": "Agencia Brasil - Economia",
+    "tipo": "automático",
+    "destaque": false,
+    "url_fonte": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/erros-de-boa-fe-na-reforma-tributaria-nao-terao-multa-diz-receita",
+    "conteudo": [
+      "As empresas que cometerem erros de boa-fé na transição da reforma tributária não sofrerão punições em 2027. A Receita Federal e o Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) regulamentaram o Programa Nacional de Conformidade Tributária (PNCT). A medida consta de ato conjunto da Receita e do CGIBS publicado no Diário Oficial da União nesta quarta-f",
+      "Esta é uma síntese automática. Consulte a publicação original para ler o conteúdo completo."
+    ]
+  },
+  {
+    "id": "auto-agencia-brasil-economia-6e237862",
+    "slug": "fazenda-mantem-previsao-de-pib-em-1-9-mas-ve-risco-de-queda-6e237862",
+    "titulo": "Fazenda mantém previsão de PIB em 1,9%, mas vê risco de queda",
+    "resumo": "O desempenho da economia no terceiro trimestre fez o governo adaptar as expectativas. A Secretaria de Política Econômica (SPE) do Ministério da Fazenda manteve em 1,9% a previsão de crescimento do Produto Interno Bruto (PIB) brasileiro em 2026, mas passou a considerar um viés de baixa para a estimativa. A mudança ocorre após a economia registrar retração de ",
+    "categoria": "Economia",
+    "data": "2026-12-02",
+    "atualizado": "2026-12-03",
+    "imagem": "../../assets/images/noticia-simples.jpg",
+    "fonte": "Agencia Brasil",
+    "autor": "Agencia Brasil - Economia",
+    "tipo": "automático",
+    "destaque": false,
+    "url_fonte": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/fazenda-mantem-previsao-de-pib-em-19-mas-ve-risco-de-queda",
+    "conteudo": [
+      "O desempenho da economia no terceiro trimestre fez o governo adaptar as expectativas. A Secretaria de Política Econômica (SPE) do Ministério da Fazenda manteve em 1,9% a previsão de crescimento do Produto Interno Bruto (PIB) brasileiro em 2026, mas passou a considerar um viés de baixa para a estimativa. A mudança ocorre após a economia registrar retração de ",
+      "Esta é uma síntese automática. Consulte a publicação original para ler o conteúdo completo."
+    ]
+  },
+  {
+    "id": "auto-agencia-brasil-economia-8ad61caf",
+    "slug": "ibge-revisa-crescimento-da-economia-em-2025-de-2-3-para-2-5-8ad61caf",
+    "titulo": "IBGE revisa crescimento da economia em 2025 de 2,3% para 2,5%",
+    "resumo": "O crescimento da economia brasileira em 2025 foi revisado pelo Instituto Brasileiro de Geografia e Estatística (IBGE), passando de 2,3%, como divulgado em março , para 2,5%. A atualização do Produto Interno Bruto (PIB), conjunto de bens e serviços produzidos no país, foi apresentada nesta quarta-feira (2). Notícias relacionadas: Economia brasileira recua 0,4",
+    "categoria": "Economia",
+    "data": "2026-12-02",
+    "atualizado": "2026-12-03",
+    "imagem": "../../assets/images/noticia-simples.jpg",
+    "fonte": "Agencia Brasil",
+    "autor": "Agencia Brasil - Economia",
+    "tipo": "automático",
+    "destaque": false,
+    "url_fonte": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ibge-revisa-crescimento-da-economia-em-2025-de-23-para-25",
+    "conteudo": [
+      "O crescimento da economia brasileira em 2025 foi revisado pelo Instituto Brasileiro de Geografia e Estatística (IBGE), passando de 2,3%, como divulgado em março , para 2,5%. A atualização do Produto Interno Bruto (PIB), conjunto de bens e serviços produzidos no país, foi apresentada nesta quarta-feira (2). Notícias relacionadas: Economia brasileira recua 0,4",
+      "Esta é uma síntese automática. Consulte a publicação original para ler o conteúdo completo."
+    ]
+  },
+  {
+    "id": "auto-cfc-4123132a",
+    "slug": "linguagem-clara-e-uso-responsavel-da-inteligencia-artificial-sao-desafio-4123132a",
+    "titulo": "Linguagem clara e uso responsável da inteligência artificial são desafios para a perícia contábil",
+    "resumo": "A comunicação dos resultados periciais e o uso responsável da inteligência artificial no sistema de Justiça estiveram no centro dos debates do painel realizado durante a 1ª Conferência Nacional de Perícia Contábil do Brasil (CFC/FBC), nesta terça-feira (2), em Brasília (DF). O encontro reuniu o defensor público do Distrito Federal e presidente da Associação ",
+    "categoria": "Contabilidade",
+    "data": "2026-12-02",
+    "atualizado": "2026-12-03",
+    "imagem": "../../assets/images/noticia-reforma.jpg",
+    "fonte": "CFC",
+    "autor": "Conselho Federal de Contabilidade",
+    "tipo": "automático",
+    "destaque": false,
+    "url_fonte": "https://cfc.org.br/noticias/linguagem-clara-e-uso-responsavel-da-inteligencia-artificial-sao-desafios-para-a-pericia-contabil/",
+    "conteudo": [
+      "A comunicação dos resultados periciais e o uso responsável da inteligência artificial no sistema de Justiça estiveram no centro dos debates do painel realizado durante a 1ª Conferência Nacional de Perícia Contábil do Brasil (CFC/FBC), nesta terça-feira (2), em Brasília (DF). O encontro reuniu o defensor público do Distrito Federal e presidente da Associação ",
+      "Esta é uma síntese automática. Consulte a publicação original para ler o conteúdo completo."
+    ]
+  },
+  {
+    "id": "auto-cfc-65410452",
+    "slug": "manipulacao-de-provas-por-inteligencia-artificial-acende-alerta-para-per-65410452",
+    "titulo": "Manipulação de provas por inteligência artificial acende alerta para peritos contábeis",
+    "resumo": "A inserção de comandos ocultos em documentos judiciais para manipular sistemas de inteligência artificial (IA) e os desafios éticos e jurídicos dessa prática marcaram a primeira palestra da 1ª Conferência Nacional de Perícia Contábil (CNPC), realizada na manhã desta quarta-feira (2), em Brasília (DF). Com o tema “A importância da perícia contábil na efetivid",
+    "categoria": "Empresarial",
+    "data": "2026-12-02",
+    "atualizado": "2026-12-03",
+    "imagem": "../../assets/images/noticia-reforma.jpg",
+    "fonte": "CFC",
+    "autor": "Conselho Federal de Contabilidade",
+    "tipo": "automático",
+    "destaque": false,
+    "url_fonte": "https://cfc.org.br/noticias/manipulacao-de-provas-por-inteligencia-artificial-acende-alerta-para-peritos-contabeis/",
+    "conteudo": [
+      "A inserção de comandos ocultos em documentos judiciais para manipular sistemas de inteligência artificial (IA) e os desafios éticos e jurídicos dessa prática marcaram a primeira palestra da 1ª Conferência Nacional de Perícia Contábil (CNPC), realizada na manhã desta quarta-feira (2), em Brasília (DF). Com o tema “A importância da perícia contábil na efetivid",
+      "Esta é uma síntese automática. Consulte a publicação original para ler o conteúdo completo."
+    ]
+  },
+  {
+    "id": "auto-agencia-brasil-economia-07e3aeed",
+    "slug": "manual-orienta-setor-de-turismo-a-receber-melhor-tutores-com-pets-07e3aeed",
+    "titulo": "Manual orienta setor de turismo a receber melhor tutores com pets",
+    "resumo": "O Ministério do Turismo lançou nesta quarta-feira (2) o Manual de Boas Práticas para o Turismo Pet Friendly . A publicação reúne orientações e regulamentos para que o setor de turismo se prepare para receber viajantes acompanhados de seus animais de estimação . O Brasil é o terceiro país em tamanho de população de animais de estimação, com cerca de 150 milhõ",
+    "categoria": "Economia",
+    "data": "2026-12-02",
+    "atualizado": "2026-12-03",
+    "imagem": "../../assets/images/noticia-simples.jpg",
+    "fonte": "Agencia Brasil",
+    "autor": "Agencia Brasil - Economia",
+    "tipo": "automático",
+    "destaque": false,
+    "url_fonte": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/manual-orienta-setor-de-turismo-a-receber-melhor-tutores-com-pets",
+    "conteudo": [
+      "O Ministério do Turismo lançou nesta quarta-feira (2) o Manual de Boas Práticas para o Turismo Pet Friendly . A publicação reúne orientações e regulamentos para que o setor de turismo se prepare para receber viajantes acompanhados de seus animais de estimação . O Brasil é o terceiro país em tamanho de população de animais de estimação, com cerca de 150 milhõ",
+      "Esta é uma síntese automática. Consulte a publicação original para ler o conteúdo completo."
+    ]
+  },
+  {
+    "id": "auto-agencia-brasil-economia-452cdf50",
+    "slug": "mgi-autoriza-nomeacao-adicional-de-124-aprovados-no-cpnu-2-452cdf50",
+    "titulo": "MGI autoriza nomeação adicional de 124 aprovados no CPNU 2",
+    "resumo": "O Ministério da Gestão e da Inovação em Serviços Públicos (MGI) autorizou a nomeação de 124 candidatos aprovados na segunda edição do Concurso Público Nacional Unificado (CPNU 2) . As vagas são destinadas igualmente aos cargos de Analista Técnico de Desenvolvimento Socioeconômico (ATDS) e Analista Técnico de Justiça e Defesa do ministério (ATJD). ​De acordo ",
+    "categoria": "Economia",
+    "data": "2026-12-02",
+    "atualizado": "2026-12-03",
+    "imagem": "../../assets/images/noticia-simples.jpg",
+    "fonte": "Agencia Brasil",
+    "autor": "Agencia Brasil - Economia",
+    "tipo": "automático",
+    "destaque": false,
+    "url_fonte": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mgi-autoriza-nomeacao-adicional-de-124-aprovados-no-cpnu-2",
+    "conteudo": [
+      "O Ministério da Gestão e da Inovação em Serviços Públicos (MGI) autorizou a nomeação de 124 candidatos aprovados na segunda edição do Concurso Público Nacional Unificado (CPNU 2) . As vagas são destinadas igualmente aos cargos de Analista Técnico de Desenvolvimento Socioeconômico (ATDS) e Analista Técnico de Justiça e Defesa do ministério (ATJD). ​De acordo ",
+      "Esta é uma síntese automática. Consulte a publicação original para ler o conteúdo completo."
+    ]
+  },
+  {
+    "id": "auto-cfc-8b806297",
+    "slug": "painel-destaca-a-essencialidade-do-metodo-das-provas-e-da-fundamentacao--8b806297",
+    "titulo": "Painel destaca a essencialidade do método, das provas e da fundamentação científica na perícia contábil",
+    "resumo": "A importância da perícia contábil como instrumento de produção de provas judiciais foi tema do painel Fundamentos, Prova e Epistemologia da Perícia Contábil, realizado nesta quarta-feira (2), durante a Conferência Nacional de Perícia Contábil (CNPC), em Brasília (DF). O debate reuniu a perita criminal e assistente técnica em processos Vanya Marcon, a perita ",
+    "categoria": "Contabilidade",
+    "data": "2026-12-02",
+    "atualizado": "2026-12-03",
+    "imagem": "../../assets/images/noticia-reforma.jpg",
+    "fonte": "CFC",
+    "autor": "Conselho Federal de Contabilidade",
+    "tipo": "automático",
+    "destaque": false,
+    "url_fonte": "https://cfc.org.br/noticias/painel-destaca-a-essencialidade-do-metodo-das-provas-e-da-fundamentacao-cientifica-na-pericia-contabil/",
+    "conteudo": [
+      "A importância da perícia contábil como instrumento de produção de provas judiciais foi tema do painel Fundamentos, Prova e Epistemologia da Perícia Contábil, realizado nesta quarta-feira (2), durante a Conferência Nacional de Perícia Contábil (CNPC), em Brasília (DF). O debate reuniu a perita criminal e assistente técnica em processos Vanya Marcon, a perita ",
+      "Esta é uma síntese automática. Consulte a publicação original para ler o conteúdo completo."
+    ]
+  },
+  {
+    "id": "auto-cfc-8fc042c6",
+    "slug": "pericia-contabil-no-contencioso-civel-e-societario-e-tema-de-painel-de-c-8fc042c6",
+    "titulo": "Perícia Contábil no contencioso cível e societário é tema de painel de conferência nacional",
+    "resumo": "O quarto painel da Conferência Nacional de Perícia Contábil levou o público do evento a refletir sobre a Perícia Contábil no contencioso cível e societário. A discussão aconteceu na tarde desta quarta-feira (2), em Brasília/DF, com transmissão ao vivo para os participantes on-line. A iniciativa é uma realização da Fundação Brasileira de Contabilidade (FBC), ",
+    "categoria": "Contabilidade",
+    "data": "2026-12-02",
+    "atualizado": "2026-12-03",
+    "imagem": "../../assets/images/noticia-reforma.jpg",
+    "fonte": "CFC",
+    "autor": "Conselho Federal de Contabilidade",
+    "tipo": "automático",
+    "destaque": false,
+    "url_fonte": "https://cfc.org.br/noticias/pericia-contabil-no-contencioso-civel-e-societario-e-tema-de-painel-de-conferencia-nacional/",
+    "conteudo": [
+      "O quarto painel da Conferência Nacional de Perícia Contábil levou o público do evento a refletir sobre a Perícia Contábil no contencioso cível e societário. A discussão aconteceu na tarde desta quarta-feira (2), em Brasília/DF, com transmissão ao vivo para os participantes on-line. A iniciativa é uma realização da Fundação Brasileira de Contabilidade (FBC), ",
+      "Esta é uma síntese automática. Consulte a publicação original para ler o conteúdo completo."
+    ]
+  },
+  {
+    "id": "auto-cfc-175a6a68",
+    "slug": "peritos-contabeis-ganham-destaque-como-agentes-estrategicos-no-combate-a-175a6a68",
+    "titulo": "Peritos contábeis ganham destaque como agentes estratégicos no combate à corrupção na CNPC",
+    "resumo": "A perícia contábil como instrumento de combate à corrupção e de efetividade da justiça foi o tema do primeiro painel da Conferência Nacional de Perícia Contábil (CNPC). O evento acontece na modalidade híbrida e reúne mais de 400 participantes. As atividades presenciais ocorrem em Brasília/DF, nos dias 2 e 3 de dezembro. O membro cofundador e diretor do Movim",
+    "categoria": "Empresarial",
+    "data": "2026-12-02",
+    "atualizado": "2026-12-03",
+    "imagem": "../../assets/images/noticia-reforma.jpg",
+    "fonte": "CFC",
+    "autor": "Conselho Federal de Contabilidade",
+    "tipo": "automático",
+    "destaque": false,
+    "url_fonte": "https://cfc.org.br/noticias/peritos-contabeis-ganham-destaque-como-agentes-estrategicos-no-combate-a-corrupcao-na-cnpc/",
+    "conteudo": [
+      "A perícia contábil como instrumento de combate à corrupção e de efetividade da justiça foi o tema do primeiro painel da Conferência Nacional de Perícia Contábil (CNPC). O evento acontece na modalidade híbrida e reúne mais de 400 participantes. As atividades presenciais ocorrem em Brasília/DF, nos dias 2 e 3 de dezembro. O membro cofundador e diretor do Movim",
+      "Esta é uma síntese automática. Consulte a publicação original para ler o conteúdo completo."
+    ]
+  },
+  {
+    "id": "auto-agencia-brasil-economia-a0ede4bc",
+    "slug": "previdencia-tera-ajustes-mas-sem-mudanca-na-idade-minima-diz-wolney-a0ede4bc",
+    "titulo": "Previdência terá ajustes, mas sem mudança na idade mínima, diz Wolney",
+    "resumo": "O ministro da Previdência Social, Wolney Queiroz, afirmou nesta quarta-feira (2) que os serviços prestados pelo Instituto Nacional do Seguro Social (INSS) devem continuar passando por ajustes para melhoraria da eficiência do sistema. Ele lembrou, no entanto, que o presidente Luiz Inácio Lula da Silva já descartou mudanças na idade mínima para aposentadoria .",
+    "categoria": "Economia",
+    "data": "2026-12-02",
+    "atualizado": "2026-12-03",
+    "imagem": "../../assets/images/noticia-simples.jpg",
+    "fonte": "Agencia Brasil",
+    "autor": "Agencia Brasil - Economia",
+    "tipo": "automático",
+    "destaque": false,
+    "url_fonte": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/previdencia-tera-ajustes-mas-sem-mudanca-na-idade-minima-diz-wolney",
+    "conteudo": [
+      "O ministro da Previdência Social, Wolney Queiroz, afirmou nesta quarta-feira (2) que os serviços prestados pelo Instituto Nacional do Seguro Social (INSS) devem continuar passando por ajustes para melhoraria da eficiência do sistema. Ele lembrou, no entanto, que o presidente Luiz Inácio Lula da Silva já descartou mudanças na idade mínima para aposentadoria .",
+      "Esta é uma síntese automática. Consulte a publicação original para ler o conteúdo completo."
+    ]
+  },
+  {
+    "id": "auto-agencia-brasil-economia-05964bce",
+    "slug": "wolney-queiroz-diz-que-governo-alertou-fundos-sobre-banco-master-05964bce",
+    "titulo": "Wolney Queiroz diz que governo alertou fundos sobre Banco Master",
+    "resumo": "O ministro da Previdência Social, Wolney Queiroz, afirmou nesta quarta-feira (2) que o governo federal alertou gestores de regimes próprios de previdência de estados e municípios sobre os riscos de investimentos no Banco Master. Segundo ele, a maior parte dos fundos seguiu a orientação. Em entrevista ao programa Bom Dia, Ministro , produzido pela Empresa Bra",
+    "categoria": "Empresarial",
+    "data": "2026-12-02",
+    "atualizado": "2026-12-03",
+    "imagem": "../../assets/images/noticia-simples.jpg",
+    "fonte": "Agencia Brasil",
+    "autor": "Agencia Brasil - Economia",
+    "tipo": "automático",
+    "destaque": false,
+    "url_fonte": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/wolney-queiroz-diz-que-governo-alertou-fundos-sobre-banco-master",
+    "conteudo": [
+      "O ministro da Previdência Social, Wolney Queiroz, afirmou nesta quarta-feira (2) que o governo federal alertou gestores de regimes próprios de previdência de estados e municípios sobre os riscos de investimentos no Banco Master. Segundo ele, a maior parte dos fundos seguiu a orientação. Em entrevista ao programa Bom Dia, Ministro , produzido pela Empresa Bra",
       "Esta é uma síntese automática. Consulte a publicação original para ler o conteúdo completo."
     ]
   },
@@ -25,7 +367,7 @@
     "resumo": "A transformação digital nas organizações depende não apenas da adoção de novas tecnologias, mas também da capacidade das equipes de rever comportamentos, integrar áreas e desenvolver uma cultura de inovação. Essa foi a principal reflexão do Seminário Cultura Digital e Inovação Organizacional, promovido, nesta terça-feira (1º/12), pela Escola de Governança e ",
     "categoria": "Contabilidade",
     "data": "2026-12-01",
-    "atualizado": "2026-12-02",
+    "atualizado": "2026-12-03",
     "imagem": "../../assets/images/noticia-reforma.jpg",
     "fonte": "CFC",
     "autor": "Conselho Federal de Contabilidade",
@@ -34,348 +376,6 @@
     "url_fonte": "https://cfc.org.br/noticias/cultura-organizacional-e-decisiva-para-o-avanco-da-transformacao-digital/",
     "conteudo": [
       "A transformação digital nas organizações depende não apenas da adoção de novas tecnologias, mas também da capacidade das equipes de rever comportamentos, integrar áreas e desenvolver uma cultura de inovação. Essa foi a principal reflexão do Seminário Cultura Digital e Inovação Organizacional, promovido, nesta terça-feira (1º/12), pela Escola de Governança e ",
-      "Esta é uma síntese automática. Consulte a publicação original para ler o conteúdo completo."
-    ]
-  },
-  {
-    "id": "auto-agencia-brasil-economia-1d6b9a7e",
-    "slug": "dolar-aproxima-se-de-r-5-60-e-interrompe-sequencia-de-quedas-1d6b9a7e",
-    "titulo": "Dólar aproxima-se de R$ 5,60 e interrompe sequência de quedas",
-    "resumo": "O dólar voltou a subir nesta terça-feira (1º) e encerrou o dia acima de R$ 5,58, acompanhando o fortalecimento da moeda estadunidense no exterior. Na contramão, a bolsa brasileira recuou mais de 2% em um movimento de realização de lucros, após a forte valorização registrada na semana passada. O mercado também acompanhou a primeira manifestação pública de Lui",
-    "categoria": "Empresarial",
-    "data": "2026-12-01",
-    "atualizado": "2026-12-02",
-    "imagem": "../../assets/images/noticia-simples.jpg",
-    "fonte": "Agencia Brasil",
-    "autor": "Agencia Brasil - Economia",
-    "tipo": "automático",
-    "destaque": false,
-    "url_fonte": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-aproxima-se-de-r-560-e-interrompe-sequencia-de-quedas",
-    "conteudo": [
-      "O dólar voltou a subir nesta terça-feira (1º) e encerrou o dia acima de R$ 5,58, acompanhando o fortalecimento da moeda estadunidense no exterior. Na contramão, a bolsa brasileira recuou mais de 2% em um movimento de realização de lucros, após a forte valorização registrada na semana passada. O mercado também acompanhou a primeira manifestação pública de Lui",
-      "Esta é uma síntese automática. Consulte a publicação original para ler o conteúdo completo."
-    ]
-  },
-  {
-    "id": "auto-agencia-brasil-economia-1ca8dfdd",
-    "slug": "entenda-como-o-leilao-de-baterias-pode-beneficiar-a-energia-renovavel-1ca8dfdd",
-    "titulo": "Entenda como o leilão de baterias pode beneficiar a energia renovável",
-    "resumo": "Estão marcados para esta semana os dois primeiros leilões de reserva de capacidade para armazenamento de energia no país. São leilões para a aquisição de sistemas de baterias que vão armazenar o excesso de energia gerada pelo sistema elétrico do país. O primeiro leilão deve acontecer às 10h desta quarta-feira (2). O segundo, no mesmo horário da sexta-feira (",
-    "categoria": "Empresarial",
-    "data": "2026-12-01",
-    "atualizado": "2026-12-02",
-    "imagem": "../../assets/images/noticia-simples.jpg",
-    "fonte": "Agencia Brasil",
-    "autor": "Agencia Brasil - Economia",
-    "tipo": "automático",
-    "destaque": false,
-    "url_fonte": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/entenda-como-o-leilao-de-baterias-pode-beneficiar-energia-renovavel",
-    "conteudo": [
-      "Estão marcados para esta semana os dois primeiros leilões de reserva de capacidade para armazenamento de energia no país. São leilões para a aquisição de sistemas de baterias que vão armazenar o excesso de energia gerada pelo sistema elétrico do país. O primeiro leilão deve acontecer às 10h desta quarta-feira (2). O segundo, no mesmo horário da sexta-feira (",
-      "Esta é uma síntese automática. Consulte a publicação original para ler o conteúdo completo."
-    ]
-  },
-  {
-    "id": "auto-agencia-brasil-economia-f4c5eef3",
-    "slug": "estudo-da-firjan-estima-que-el-nino-pode-reduzir-pib-em-1-1-f4c5eef3",
-    "titulo": "Estudo da Firjan estima que El Niño pode reduzir PIB em 1,1%",
-    "resumo": "Um estudo da Federação das Indústrias do Estado do Rio de Janeiro (Firjan) prevê que o fenômeno El Niño reduza o Produto Interno Bruto (PIB) brasileiro em até 1,1%, com uma perda de R$ 143 bilhões. Os principais riscos envolvem chuvas intensas e concentradas, temperaturas elevadas e períodos de estiagem . Os números, segundo a entidade, reforçam a necessidad",
-    "categoria": "Economia",
-    "data": "2026-12-01",
-    "atualizado": "2026-12-02",
-    "imagem": "../../assets/images/noticia-simples.jpg",
-    "fonte": "Agencia Brasil",
-    "autor": "Agencia Brasil - Economia",
-    "tipo": "automático",
-    "destaque": false,
-    "url_fonte": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/estudo-da-firjan-estima-que-el-nino-pode-reduzir-pib-em-11",
-    "conteudo": [
-      "Um estudo da Federação das Indústrias do Estado do Rio de Janeiro (Firjan) prevê que o fenômeno El Niño reduza o Produto Interno Bruto (PIB) brasileiro em até 1,1%, com uma perda de R$ 143 bilhões. Os principais riscos envolvem chuvas intensas e concentradas, temperaturas elevadas e períodos de estiagem . Os números, segundo a entidade, reforçam a necessidad",
-      "Esta é uma síntese automática. Consulte a publicação original para ler o conteúdo completo."
-    ]
-  },
-  {
-    "id": "auto-agencia-brasil-economia-a06a9f62",
-    "slug": "fim-da-escala-6x1-exige-atualizacao-no-esocial-ate-15-de-janeiro-a06a9f62",
-    "titulo": "Fim da escala 6x1 exige atualização no eSocial até 15 de janeiro",
-    "resumo": "O fim da escala 6x1, que entrará em vigor em 16 de dezembro , exigirá que tanto empresas como empregadores domésticos atualizem os dados dos trabalhadores no eSocial até 15 de janeiro. Mesmo o empregador que já concede duas folgas semanais e mantém jornada inferior a 42 horas ao trabalhador precisará revisar e atualizar as informações contratuais no sistema ",
-    "categoria": "Trabalhista",
-    "data": "2026-12-01",
-    "atualizado": "2026-12-02",
-    "imagem": "../../assets/images/noticia-simples.jpg",
-    "fonte": "Agencia Brasil",
-    "autor": "Agencia Brasil - Economia",
-    "tipo": "automático",
-    "destaque": false,
-    "url_fonte": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/fim-da-escala-6x1-exige-atualizacao-no-esocial-ate-15-de-janeiro",
-    "conteudo": [
-      "O fim da escala 6x1, que entrará em vigor em 16 de dezembro , exigirá que tanto empresas como empregadores domésticos atualizem os dados dos trabalhadores no eSocial até 15 de janeiro. Mesmo o empregador que já concede duas folgas semanais e mantém jornada inferior a 42 horas ao trabalhador precisará revisar e atualizar as informações contratuais no sistema ",
-      "Esta é uma síntese automática. Consulte a publicação original para ler o conteúdo completo."
-    ]
-  },
-  {
-    "id": "auto-agencia-brasil-economia-2e17f8e6",
-    "slug": "governo-publica-programacao-orcamentaria-com-liberacao-de-r-3-43-bi-2e17f8e6",
-    "titulo": "Governo publica programação orçamentária, com liberação de R$ 3,43 bi",
-    "resumo": "O governo federal publicou nesta segunda-feira (30), em edição especial do Diário Oficial da União , o Decreto 13.177 , que atualiza a programação orçamentária e financeira de 2026 e operacionaliza as limitações e bloqueios de despesas. O documento detalha a liberação dos R$ 3,43 bilhões do Orçamento , definida após a divulgação do Relatório de Avaliação de ",
-    "categoria": "Economia",
-    "data": "2026-12-01",
-    "atualizado": "2026-12-02",
-    "imagem": "../../assets/images/noticia-simples.jpg",
-    "fonte": "Agencia Brasil",
-    "autor": "Agencia Brasil - Economia",
-    "tipo": "automático",
-    "destaque": false,
-    "url_fonte": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-publica-programacao-orcamentaria-com-liberacao-de-r-343-bi",
-    "conteudo": [
-      "O governo federal publicou nesta segunda-feira (30), em edição especial do Diário Oficial da União , o Decreto 13.177 , que atualiza a programação orçamentária e financeira de 2026 e operacionaliza as limitações e bloqueios de despesas. O documento detalha a liberação dos R$ 3,43 bilhões do Orçamento , definida após a divulgação do Relatório de Avaliação de ",
-      "Esta é uma síntese automática. Consulte a publicação original para ler o conteúdo completo."
-    ]
-  },
-  {
-    "id": "auto-agencia-brasil-economia-4d0dba6d",
-    "slug": "petrobras-reajusta-preco-medio-do-querosene-de-aviacao-em-0-8-4d0dba6d",
-    "titulo": "Petrobras reajusta preço médio do querosene de aviação em 0,8%",
-    "resumo": "O preço do querosene de aviação (QAV) vendido pela Petrobras às distribuidoras está 0,8% mais alto, em média, a partir desta terça-feira (1º). O QAV é utilizado por aviões e helicópteros. O preço médio do litro nas refinarias da companhia passa a ser R$ 6,742. Em novembro, o valor era R$ 6,690, ou seja, uma variação de R$ 0,05. Notícias relacionadas: Petrobr",
-    "categoria": "Economia",
-    "data": "2026-12-01",
-    "atualizado": "2026-12-02",
-    "imagem": "../../assets/images/noticia-simples.jpg",
-    "fonte": "Agencia Brasil",
-    "autor": "Agencia Brasil - Economia",
-    "tipo": "automático",
-    "destaque": false,
-    "url_fonte": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/petrobras-reajusta-preco-medio-do-querosene-de-aviacao-em-08",
-    "conteudo": [
-      "O preço do querosene de aviação (QAV) vendido pela Petrobras às distribuidoras está 0,8% mais alto, em média, a partir desta terça-feira (1º). O QAV é utilizado por aviões e helicópteros. O preço médio do litro nas refinarias da companhia passa a ser R$ 6,742. Em novembro, o valor era R$ 6,690, ou seja, uma variação de R$ 0,05. Notícias relacionadas: Petrobr",
-      "Esta é uma síntese automática. Consulte a publicação original para ler o conteúdo completo."
-    ]
-  },
-  {
-    "id": "auto-agencia-brasil-economia-e072cd2e",
-    "slug": "sinal-5g-supera-meta-e-alcanca-mais-de-160-milhoes-de-brasileiros-e072cd2e",
-    "titulo": "Sinal 5G supera meta e alcança mais de 160 milhões de brasileiros",
-    "resumo": "A rede móvel de quinta geração está disponível para mais de 160 milhões de brasileiros e superou com antecedência a meta de expansão prevista para 2026. Segundo dados do Ministério das Comunicações divulgados nesta terça-feira (1º), 1.719 municípios tiveram a faixa de frequência liberada para operação da tecnologia, número 16,6% superior à meta de 1.474 cida",
-    "categoria": "Economia",
-    "data": "2026-12-01",
-    "atualizado": "2026-12-02",
-    "imagem": "../../assets/images/noticia-simples.jpg",
-    "fonte": "Agencia Brasil",
-    "autor": "Agencia Brasil - Economia",
-    "tipo": "automático",
-    "destaque": false,
-    "url_fonte": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/sinal-5g-supera-meta-e-alcanca-mais-de-160-milhoes-de-brasileiros",
-    "conteudo": [
-      "A rede móvel de quinta geração está disponível para mais de 160 milhões de brasileiros e superou com antecedência a meta de expansão prevista para 2026. Segundo dados do Ministério das Comunicações divulgados nesta terça-feira (1º), 1.719 municípios tiveram a faixa de frequência liberada para operação da tecnologia, número 16,6% superior à meta de 1.474 cida",
-      "Esta é uma síntese automática. Consulte a publicação original para ler o conteúdo completo."
-    ]
-  },
-  {
-    "id": "auto-agencia-brasil-economia-eec73575",
-    "slug": "trabuco-defende-parceria-entre-poderes-na-conducao-da-economia-do-pais-eec73575",
-    "titulo": "Trabuco defende parceria entre poderes na condução da economia do país",
-    "resumo": "Em seu primeiro discurso após ser indicado para ocupar o Ministério da Fazenda em 2027, Luiz Carlos Trabuco destacou a importância dos poderes Legislativo e do Judiciário como parceiros na condução da economia do país. “Tenho a certeza que serão parceiros na construção deste caminho que nos levará a um maior crescimento, preservação de emprego, controle da i",
-    "categoria": "Trabalhista",
-    "data": "2026-12-01",
-    "atualizado": "2026-12-02",
-    "imagem": "../../assets/images/noticia-simples.jpg",
-    "fonte": "Agencia Brasil",
-    "autor": "Agencia Brasil - Economia",
-    "tipo": "automático",
-    "destaque": false,
-    "url_fonte": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/trabuco-defende-parceria-entre-poderes-na-conducao-da-economia-do-pais",
-    "conteudo": [
-      "Em seu primeiro discurso após ser indicado para ocupar o Ministério da Fazenda em 2027, Luiz Carlos Trabuco destacou a importância dos poderes Legislativo e do Judiciário como parceiros na condução da economia do país. “Tenho a certeza que serão parceiros na construção deste caminho que nos levará a um maior crescimento, preservação de emprego, controle da i",
-      "Esta é uma síntese automática. Consulte a publicação original para ler o conteúdo completo."
-    ]
-  },
-  {
-    "id": "auto-agencia-brasil-economia-3488cad1",
-    "slug": "bolsa-avanca-1-e-registra-melhor-desempenho-mensal-desde-janeiro-3488cad1",
-    "titulo": "Bolsa avança 1% e registra melhor desempenho mensal desde janeiro",
-    "resumo": "O mercado financeiro encerrou a sessão desta segunda-feira (30) com desempenho misto. A bolsa de valores avançou 1% e fechou próxima dos 178 mil pontos, consolidando em novembro seu melhor desempenho mensal desde janeiro. Após cair 4% na sexta-feira (27), o dólar voltou a subir e encerrou o dia em R$ 5,57, acompanhando o fortalecimento global da moeda estadu",
-    "categoria": "Economia",
-    "data": "2026-11-30",
-    "atualizado": "2026-12-02",
-    "imagem": "../../assets/images/noticia-simples.jpg",
-    "fonte": "Agencia Brasil",
-    "autor": "Agencia Brasil - Economia",
-    "tipo": "automático",
-    "destaque": false,
-    "url_fonte": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/bolsa-avanca-1-e-registra-melhor-desempenho-mensal-desde-janeiro",
-    "conteudo": [
-      "O mercado financeiro encerrou a sessão desta segunda-feira (30) com desempenho misto. A bolsa de valores avançou 1% e fechou próxima dos 178 mil pontos, consolidando em novembro seu melhor desempenho mensal desde janeiro. Após cair 4% na sexta-feira (27), o dólar voltou a subir e encerrou o dia em R$ 5,57, acompanhando o fortalecimento global da moeda estadu",
-      "Esta é uma síntese automática. Consulte a publicação original para ler o conteúdo completo."
-    ]
-  },
-  {
-    "id": "auto-cfc-82e09350",
-    "slug": "anuidade-2027-saiba-como-garantir-ate-15-de-desconto-com-a-adesao-ao-dom-82e09350",
-    "titulo": "Anuidade 2027: saiba como garantir até 15% de desconto com a adesão ao Domicílio Eletrônico",
-    "resumo": "Profissionais da contabilidade e organizações contábeis têm até 4 de dezembro de 2026 para aderir ao Domicílio Eletrônico (D-e) e garantir 5% de desconto na anuidade de 2027. O benefício pode ser acumulado com os descontos por antecipação do pagamento, permitindo uma redução de até 15% no valor da anuidade, conforme as condições estabelecidas pelo Conselho F",
-    "categoria": "Contabilidade",
-    "data": "2026-11-27",
-    "atualizado": "2026-12-02",
-    "imagem": "../../assets/images/noticia-reforma.jpg",
-    "fonte": "CFC",
-    "autor": "Conselho Federal de Contabilidade",
-    "tipo": "automático",
-    "destaque": false,
-    "url_fonte": "https://cfc.org.br/noticias/anuidade-2027-saiba-como-garantir-ate-15-de-desconto-com-a-adesao-ao-domicilio-eletronico/",
-    "conteudo": [
-      "Profissionais da contabilidade e organizações contábeis têm até 4 de dezembro de 2026 para aderir ao Domicílio Eletrônico (D-e) e garantir 5% de desconto na anuidade de 2027. O benefício pode ser acumulado com os descontos por antecipação do pagamento, permitindo uma redução de até 15% no valor da anuidade, conforme as condições estabelecidas pelo Conselho F",
-      "Esta é uma síntese automática. Consulte a publicação original para ler o conteúdo completo."
-    ]
-  },
-  {
-    "id": "auto-cfc-2747ec26",
-    "slug": "ibracon-promove-hackathon-para-promover-desafios-entre-alunos-e-professo-2747ec26",
-    "titulo": "Ibracon promove Hackathon para promover desafios entre alunos e professores de Ciências Contábeis",
-    "resumo": "Instituições de Ensino Superior já podem inscrever suas equipes na competição Transformar ideias em soluções para os desafios da Auditoria Independente é a proposta da 5ª edição do Hackathon do Ibracon, que está com inscrições abertas para Instituições de Ensino Superior (IES). A iniciativa oferece a estudantes e professores a oportunidade de aplicar conheci",
-    "categoria": "Contabilidade",
-    "data": "2026-11-27",
-    "atualizado": "2026-12-02",
-    "imagem": "../../assets/images/noticia-reforma.jpg",
-    "fonte": "CFC",
-    "autor": "Conselho Federal de Contabilidade",
-    "tipo": "automático",
-    "destaque": false,
-    "url_fonte": "https://cfc.org.br/noticias/ibracon-promove-hackathon-para-desafiar-estudantes-de-ciencias-contabeis/",
-    "conteudo": [
-      "Instituições de Ensino Superior já podem inscrever suas equipes na competição Transformar ideias em soluções para os desafios da Auditoria Independente é a proposta da 5ª edição do Hackathon do Ibracon, que está com inscrições abertas para Instituições de Ensino Superior (IES). A iniciativa oferece a estudantes e professores a oportunidade de aplicar conheci",
-      "Esta é uma síntese automática. Consulte a publicação original para ler o conteúdo completo."
-    ]
-  },
-  {
-    "id": "auto-cfc-c7dd02f0",
-    "slug": "nao-perca-o-prazo-profissionais-tem-ate-31-de-dezembro-para-completar-40-c7dd02f0",
-    "titulo": "Não perca o prazo: profissionais têm até 31 de dezembro para completar 40 pontos no PEPC",
-    "resumo": "Os profissionais obrigados ao Programa de Educação Profissional Continuada (PEPC) têm até o dia 31 de dezembro de 2026 para alcançar os 40 pontos anuais. As capacitações finalizadas ou realizadas após essa data não geram pontuação para o exercício. As orientações sobre esse processo estão estabelecidas na Norma Brasileira de Contabilidade (NBC) PG 12 (R5). P",
-    "categoria": "Contabilidade",
-    "data": "2026-11-27",
-    "atualizado": "2026-12-02",
-    "imagem": "../../assets/images/noticia-reforma.jpg",
-    "fonte": "CFC",
-    "autor": "Conselho Federal de Contabilidade",
-    "tipo": "automático",
-    "destaque": false,
-    "url_fonte": "https://cfc.org.br/noticias/nao-perca-o-prazo-profissionais-tem-ate-31-de-dezembro-para-completar-40-pontos-no-pepc/",
-    "conteudo": [
-      "Os profissionais obrigados ao Programa de Educação Profissional Continuada (PEPC) têm até o dia 31 de dezembro de 2026 para alcançar os 40 pontos anuais. As capacitações finalizadas ou realizadas após essa data não geram pontuação para o exercício. As orientações sobre esse processo estão estabelecidas na Norma Brasileira de Contabilidade (NBC) PG 12 (R5). P",
-      "Esta é uma síntese automática. Consulte a publicação original para ler o conteúdo completo."
-    ]
-  },
-  {
-    "id": "auto-cfc-9467cca0",
-    "slug": "cfc-defende-regulamentacao-do-conselho-de-gestao-fiscal-para-aprimorar-a-9467cca0",
-    "titulo": "CFC defende regulamentação do Conselho de Gestão Fiscal para aprimorar a qualidade do gasto público",
-    "resumo": "A regulamentação do Conselho de Gestão Fiscal (CGF) foi tema da audiência pública realizada na manhã desta quinta-feira (26), no Senado Federal. O Conselho Federal de Contabilidade (CFC) foi representado pelo conselheiro José Luiz Marques Barreto. Promovida pela Comissão de Transparência, Governança, Fiscalização e Controle e Defesa do Consumidor (CTFC), a a",
-    "categoria": "Contabilidade",
-    "data": "2026-11-26",
-    "atualizado": "2026-12-02",
-    "imagem": "../../assets/images/noticia-reforma.jpg",
-    "fonte": "CFC",
-    "autor": "Conselho Federal de Contabilidade",
-    "tipo": "automático",
-    "destaque": false,
-    "url_fonte": "https://cfc.org.br/noticias/cfc-defende-regulamentacao-do-conselho-de-gestao-fiscal-para-aprimorar-a-qualidade-do-gasto-publico/",
-    "conteudo": [
-      "A regulamentação do Conselho de Gestão Fiscal (CGF) foi tema da audiência pública realizada na manhã desta quinta-feira (26), no Senado Federal. O Conselho Federal de Contabilidade (CFC) foi representado pelo conselheiro José Luiz Marques Barreto. Promovida pela Comissão de Transparência, Governança, Fiscalização e Controle e Defesa do Consumidor (CTFC), a a",
-      "Esta é uma síntese automática. Consulte a publicação original para ler o conteúdo completo."
-    ]
-  },
-  {
-    "id": "auto-cfc-70c3fd0a",
-    "slug": "cfc-publica-resultado-do-premio-olivio-koliver-e-destaca-pesquisa-sobre--70c3fd0a",
-    "titulo": "CFC publica resultado do Prêmio Olivio Koliver e destaca pesquisa sobre hedge no agronegócio",
-    "resumo": "“Estratégias de proteção do resultado no agronegócio: prática do hedge econômico e adoção do hedge accounting” é o artigo vencedor da edição 2025 do Prêmio Olivio Koliver, promovido pelo Conselho Federal de Contabilidade (CFC). O resultado foi publicado no Diário Oficial da União (DOU) em 18 de novembro de 2026. O trabalho é de autoria de Lucas Martins Santo",
-    "categoria": "Trabalhista",
-    "data": "2026-11-26",
-    "atualizado": "2026-12-02",
-    "imagem": "../../assets/images/noticia-reforma.jpg",
-    "fonte": "CFC",
-    "autor": "Conselho Federal de Contabilidade",
-    "tipo": "automático",
-    "destaque": false,
-    "url_fonte": "https://cfc.org.br/noticias/cfc-publica-resultado-do-premio-olivio-koliver-e-destaca-pesquisa-sobre-hedge-no-agronegocio/",
-    "conteudo": [
-      "“Estratégias de proteção do resultado no agronegócio: prática do hedge econômico e adoção do hedge accounting” é o artigo vencedor da edição 2025 do Prêmio Olivio Koliver, promovido pelo Conselho Federal de Contabilidade (CFC). O resultado foi publicado no Diário Oficial da União (DOU) em 18 de novembro de 2026. O trabalho é de autoria de Lucas Martins Santo",
-      "Esta é uma síntese automática. Consulte a publicação original para ler o conteúdo completo."
-    ]
-  },
-  {
-    "id": "auto-cfc-51ea944f",
-    "slug": "conselho-federal-de-contabilidade-prestigia-posse-da-nova-diretoria-da-f-51ea944f",
-    "titulo": "Conselho Federal de Contabilidade prestigia posse da nova diretoria da FEA/USP",
-    "resumo": "O fortalecimento das relações entre a academia e a profissão contábil marcou a participação do Conselho Federal de Contabilidade (CFC) na solenidade de posse da nova diretoria da Faculdade de Economia, Administração, Contabilidade e Atuária da Universidade de São Paulo (FEA/USP), realizada nesta quarta-feira (25), em São Paulo (SP). O vice-presidente Técnico",
-    "categoria": "Contabilidade",
-    "data": "2026-11-26",
-    "atualizado": "2026-12-02",
-    "imagem": "../../assets/images/noticia-reforma.jpg",
-    "fonte": "CFC",
-    "autor": "Conselho Federal de Contabilidade",
-    "tipo": "automático",
-    "destaque": false,
-    "url_fonte": "https://cfc.org.br/noticias/cfc-prestigia-posse-da-nova-diretoria-da-fea-usp/",
-    "conteudo": [
-      "O fortalecimento das relações entre a academia e a profissão contábil marcou a participação do Conselho Federal de Contabilidade (CFC) na solenidade de posse da nova diretoria da Faculdade de Economia, Administração, Contabilidade e Atuária da Universidade de São Paulo (FEA/USP), realizada nesta quarta-feira (25), em São Paulo (SP). O vice-presidente Técnico",
-      "Esta é uma síntese automática. Consulte a publicação original para ler o conteúdo completo."
-    ]
-  },
-  {
-    "id": "auto-cfc-0b1f98ad",
-    "slug": "evento-debate-desafios-e-perspectivas-da-contabilidade-regulatoria-no-br-0b1f98ad",
-    "titulo": "Evento debate desafios e perspectivas da contabilidade regulatória no Brasil",
-    "resumo": "Os profissionais da contabilidade que atuam em empresas com atividades sujeitas à regulação tarifária terão a oportunidade de aprofundar seus conhecimentos sobre a IFRS 20 e os desafios relacionados à sua implementação. No dia 1º de dezembro de 2026, a Fundação de Apoio aos Comitês de Pronunciamentos Contábeis e de Sustentabilidade (FACPCS) promoverá o event",
-    "categoria": "Empresarial",
-    "data": "2026-11-26",
-    "atualizado": "2026-12-02",
-    "imagem": "../../assets/images/noticia-reforma.jpg",
-    "fonte": "CFC",
-    "autor": "Conselho Federal de Contabilidade",
-    "tipo": "automático",
-    "destaque": false,
-    "url_fonte": "https://cfc.org.br/noticias/evento-debate-desafios-e-perspectivas-da-contabilidade-regulatoria-no-brasil/",
-    "conteudo": [
-      "Os profissionais da contabilidade que atuam em empresas com atividades sujeitas à regulação tarifária terão a oportunidade de aprofundar seus conhecimentos sobre a IFRS 20 e os desafios relacionados à sua implementação. No dia 1º de dezembro de 2026, a Fundação de Apoio aos Comitês de Pronunciamentos Contábeis e de Sustentabilidade (FACPCS) promoverá o event",
-      "Esta é uma síntese automática. Consulte a publicação original para ler o conteúdo completo."
-    ]
-  },
-  {
-    "id": "auto-cfc-740a4cfa",
-    "slug": "conselhos-federais-e-ministros-do-tcu-discutem-regras-de-fiscalizacao-em-740a4cfa",
-    "titulo": "Conselhos federais e ministros do TCU discutem regras de fiscalização em mesa-redonda na FGV",
-    "resumo": "Promovido pela FGV Conhecimento em parceria com o CFC, encontro debateu diretrizes de controle externo, governança e segurança jurídica dos conselhos profissionais. Presidentes de conselhos federais de profissões regulamentadas e ministros do Tribunal de Contas da União (TCU) discutiram, na terça-feira (24), em Brasília, a elaboração de uma norma específica ",
-    "categoria": "Contabilidade",
-    "data": "2026-11-25",
-    "atualizado": "2026-12-02",
-    "imagem": "../../assets/images/noticia-reforma.jpg",
-    "fonte": "CFC",
-    "autor": "Conselho Federal de Contabilidade",
-    "tipo": "automático",
-    "destaque": false,
-    "url_fonte": "https://cfc.org.br/noticias/conselhos-federais-e-ministros-do-tcu-discutem-regras-de-fiscalizacao-em-mesa-redonda-na-fgv/",
-    "conteudo": [
-      "Promovido pela FGV Conhecimento em parceria com o CFC, encontro debateu diretrizes de controle externo, governança e segurança jurídica dos conselhos profissionais. Presidentes de conselhos federais de profissões regulamentadas e ministros do Tribunal de Contas da União (TCU) discutiram, na terça-feira (24), em Brasília, a elaboração de uma norma específica ",
-      "Esta é uma síntese automática. Consulte a publicação original para ler o conteúdo completo."
-    ]
-  },
-  {
-    "id": "auto-cfc-d39a0582",
-    "slug": "falta-uma-semana-para-evento-nacional-de-pericia-contabil-d39a0582",
-    "titulo": "Falta uma semana para evento nacional de perícia contábil",
-    "resumo": "Na próxima quarta-feira (2), acontece a Conferência Nacional de Perícia Contábil (CNPC). Realizado na modalidade híbrida, com atividades presenciais em Brasília/DF, o evento gera 13 pontos para o Programa de Educação Profissional Continuada (PEPC) para peritos. Ao todo, a programação envolve cerca de 16 horas de atividades, entre painéis, palestras e debates",
-    "categoria": "Contabilidade",
-    "data": "2026-11-25",
-    "atualizado": "2026-12-02",
-    "imagem": "../../assets/images/noticia-reforma.jpg",
-    "fonte": "CFC",
-    "autor": "Conselho Federal de Contabilidade",
-    "tipo": "automático",
-    "destaque": false,
-    "url_fonte": "https://cfc.org.br/noticias/falta-uma-semana-para-evento-nacional-de-pericia-contabil/",
-    "conteudo": [
-      "Na próxima quarta-feira (2), acontece a Conferência Nacional de Perícia Contábil (CNPC). Realizado na modalidade híbrida, com atividades presenciais em Brasília/DF, o evento gera 13 pontos para o Programa de Educação Profissional Continuada (PEPC) para peritos. Ao todo, a programação envolve cerca de 16 horas de atividades, entre painéis, palestras e debates",
       "Esta é uma síntese automática. Consulte a publicação original para ler o conteúdo completo."
     ]
   },

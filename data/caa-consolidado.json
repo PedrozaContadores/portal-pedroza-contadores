@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "generatedAt": "2026-12-02T08:05:03.275Z",
+  "generatedAt": "2026-12-03T12:42:13.848Z",
   "policy": "Conteúdos dinâmicos sincronizados exclusivamente a partir de fontes oficiais.",
   "status": "concluido-com-alertas",
   "changes": [
@@ -16,7 +16,7 @@
       "available": true,
       "required": true,
       "items": 17,
-      "hash": "05913cbd453a14c324c60bf694fbcf5b14a3b39c096ae54211394d8779a8141a",
+      "hash": "f6a60ce162a7d247a6ef82e6a14a694e371e44644b0688defaf0c46587895647",
       "updatedAt": "2026-07-26"
     },
     "agenda-tributaria": {
@@ -29,16 +29,16 @@
       "available": true,
       "required": true,
       "items": 20,
-      "hash": "33460407239692d45230aa5c675d89398278ed8c1180200551959dcb9cb5de0d",
-      "updatedAt": "2026-12-02T08:02:31.851Z"
+      "hash": "ecae1ae706cabf2300071486b1d17462efffa71331f59bc64d032fc522a03e40",
+      "updatedAt": "2026-12-03T12:39:50.219Z"
     },
     "obrigacoes": {
       "file": "data/obrigacoes.json",
       "available": true,
       "required": true,
       "items": 24,
-      "hash": "546dedc5c931269b10d759d2c8dcc5f6e9737808f92da038ebb143926793a49e",
-      "updatedAt": "2026-12-02T08:02:31.890Z"
+      "hash": "2bf7226f913701f55b680cb95f504269f63034ae87e65512b82465b1eb908efc",
+      "updatedAt": "2026-12-03T12:39:50.248Z"
     },
     "conteudo-fiscal": {
       "file": "data/conteudo-fiscal.json",
@@ -53,8 +53,8 @@
       "available": true,
       "required": true,
       "items": 23,
-      "hash": "d9d2dd44a66a8be9250278d5584de07342460e3235876476a9fa0775aaed3f7b",
-      "updatedAt": "2026-12-02T08:05:03.272Z"
+      "hash": "e347671ad7baacb3b76fa47e96374deb3bfd47fd8ca4f03079ac926829dfa330",
+      "updatedAt": "2026-12-03T12:42:13.846Z"
     },
     "formularios": {
       "file": "data/formularios.json",
@@ -69,8 +69,8 @@
       "available": true,
       "required": true,
       "items": 15,
-      "hash": "4ba1afdf990329173cf4644fe559cf2a5724695d9934776d1217149c08a9f5d7",
-      "updatedAt": "2026-12-02"
+      "hash": "c7b267d840968f21a86d6b9fdab7fbc8bbbbdb97d9f7c9e84ea59d17d64e3ff0",
+      "updatedAt": "2026-12-03"
     },
     "pesquisa-global": {
       "file": "data/pesquisa-global.json",
@@ -78,16 +78,16 @@
       "required": true,
       "items": 125,
       "hash": "c640aec37a119897ba5554394922835bbba9274039aaee8c6e38845e4deed817",
-      "updatedAt": "2026-12-02T08:05:03.275Z"
+      "updatedAt": "2026-12-03T12:42:13.848Z"
     }
   },
   "pending": [
     "Agenda Tributária Inteligente ausente na base recebida; integração será ativada automaticamente quando data/agenda-tributaria.json estiver presente."
   ],
   "linkValidation": {
-    "checkedAt": "2026-12-02T08:05:03.268Z",
+    "checkedAt": "2026-12-03T12:42:13.843Z",
     "total": 100,
-    "online": 76,
-    "alerts": 24
+    "online": 73,
+    "alerts": 27
   }
 }
