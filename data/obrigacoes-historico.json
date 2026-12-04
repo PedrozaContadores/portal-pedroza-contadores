@@ -2,6 +2,14 @@
   "version": 1,
   "entries": [
     {
+      "id": "2026-12-04T19:11:43.718Z-476371e33c",
+      "version": "2.0.0",
+      "updatedAt": "2026-12-04T19:11:43.718Z",
+      "items": 24,
+      "hash": "476371e33c7ccbad3569b19a350350b2e4332af5781161dc6cab7f0d2836b84c",
+      "note": "Consolidação automática da CIO pela CAA."
+    },
+    {
       "id": "2026-12-03T12:39:50.248Z-2bf7226f91",
       "version": "2.0.0",
       "updatedAt": "2026-12-03T12:39:50.248Z",
