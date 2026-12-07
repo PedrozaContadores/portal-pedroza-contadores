@@ -1,8 +1,8 @@
 {
   "version": "2.0.0",
   "status": "concluido-com-alertas",
-  "startedAt": "2026-12-04T19:11:04.657Z",
-  "finishedAt": "2026-12-04T19:15:15.131Z",
+  "startedAt": "2026-12-07T23:51:31.711Z",
+  "finishedAt": "2026-12-07T23:54:02.269Z",
   "executions": [
     {
       "script": "scripts/atualizar-legislacao.mjs",
@@ -39,7 +39,7 @@
         "missing": false,
         "items": 17,
         "urls": 17,
-        "hash": "24edeaa6bbea14538744e23422d374eae8d677b1d326d3bafe7665ac80fbca4c",
+        "hash": "e768484f90684810ebe054af20d22806159b26588f2c421c6e78a65b46716088",
         "errors": [],
         "nonOfficial": []
       },
@@ -57,7 +57,7 @@
         "missing": false,
         "items": 20,
         "urls": 17,
-        "hash": "3fabede2185a55213397dda23fadecc823338f4de5e4456665a2dcc2cd4179de",
+        "hash": "f1d84fdf142b6eade9a4a0b058ddeda5ad4061009bd6da6846aa327d48e3eba7",
         "errors": [],
         "nonOfficial": []
       },
@@ -68,7 +68,7 @@
         "missing": false,
         "items": 24,
         "urls": 22,
-        "hash": "476371e33c7ccbad3569b19a350350b2e4332af5781161dc6cab7f0d2836b84c",
+        "hash": "84994c8a6aacfe0a8d5d3061e951f1a5862a1b2d7c462c0c00762558a7051a47",
         "errors": [],
         "nonOfficial": []
       },
@@ -90,7 +90,7 @@
         "missing": false,
         "items": 23,
         "urls": 20,
-        "hash": "42e99d9d73a8468101bf0d9ae7e337d7ad84dd341194caf62d59563c3806ed0e",
+        "hash": "9a6b7199c770bbccc226ebae4463784595e0f23eef7fd3f77ca7ecda2451b1a0",
         "errors": [],
         "nonOfficial": []
       },
@@ -112,7 +112,7 @@
         "missing": false,
         "items": 15,
         "urls": 12,
-        "hash": "6b64bb92918c70b744a743161431808950c9552de499f4ba6b2a4132b6acc3ae",
+        "hash": "7cbe90e6ed291650f05a579538157a138e2bfcf2133064c7c6868c66a0604167",
         "errors": [],
         "nonOfficial": []
       },
@@ -130,10 +130,10 @@
     ]
   },
   "linkValidation": {
-    "checkedAt": "2026-12-04T19:15:15.124Z",
+    "checkedAt": "2026-12-07T23:54:02.262Z",
     "total": 100,
-    "online": 76,
-    "alerts": 24
+    "online": 75,
+    "alerts": 25
   },
   "changes": [
     "biblioteca-tributaria",

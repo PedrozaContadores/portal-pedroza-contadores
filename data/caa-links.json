@@ -1,8 +1,8 @@
 {
-  "checkedAt": "2026-12-04T19:15:15.124Z",
+  "checkedAt": "2026-12-07T23:54:02.262Z",
   "total": 100,
-  "online": 76,
-  "alerts": 24,
+  "online": 75,
+  "alerts": 25,
   "results": [
     {
       "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
@@ -90,14 +90,14 @@
     },
     {
       "url": "https://portal.stf.jus.br/jurisprudencia/",
-      "status": "online",
-      "code": 200,
+      "status": "alerta",
+      "code": 403,
       "finalUrl": "https://portal.stf.jus.br/jurisprudencia/"
     },
     {
       "url": "https://processo.stj.jus.br/SCON/",
-      "status": "alerta",
-      "code": 403,
+      "status": "online",
+      "code": 200,
       "finalUrl": "https://processo.stj.jus.br/SCON/"
     },
     {
@@ -120,9 +120,9 @@
     },
     {
       "url": "https://pge.rj.gov.br/divida-ativa-certidao-de-regularidade-fiscal",
-      "status": "online",
-      "code": 200,
-      "finalUrl": "https://pge.rj.gov.br/divida-ativa-certidao-conjunta-de-regularidade-fiscal-do-estado-do-rio-de-janeiro-ccrf"
+      "status": "erro",
+      "code": 0,
+      "message": "fetch failed"
     },
     {
       "url": "https://dief.rio.rj.gov.br/dief/asp/issdpni/default.asp",
@@ -371,16 +371,100 @@
       "finalUrl": "https://solucoes.receita.fazenda.gov.br/Servicos/certidaointernet/PJ/Emitir"
     },
     {
+      "url": "https://cfc.org.br/noticias/3a-edicao-do-exame-de-suficiencia-confira-os-locais-de-prova-e-as-orientacoes-para-este-domingo/",
+      "status": "online",
+      "code": 200,
+      "finalUrl": "https://cfc.org.br/noticias/3a-edicao-do-exame-de-suficiencia-confira-os-locais-de-prova-e-as-orientacoes-para-este-domingo/"
+    },
+    {
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/big-techs-concentram-poder-e-ameacam-democracia-diz-relatorio",
+      "status": "online",
+      "code": 200,
+      "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/big-techs-concentram-poder-e-ameacam-democracia-diz-relatorio"
+    },
+    {
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-apenas-024-com-reacao-pacote-fiscal",
+      "status": "online",
+      "code": 200,
+      "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-apenas-024-com-reacao-pacote-fiscal"
+    },
+    {
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/fim-das-bets-tem-apoio-de-67-dos-brasileiros-aponta-pesquisa",
+      "status": "online",
+      "code": 200,
+      "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/fim-das-bets-tem-apoio-de-67-dos-brasileiros-aponta-pesquisa"
+    },
+    {
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-prepara-cobranca-de-iof-sobre-titulos-isentos-como-lci-e-lca",
+      "status": "online",
+      "code": 200,
+      "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-prepara-cobranca-de-iof-sobre-titulos-isentos-como-lci-e-lca"
+    },
+    {
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mercado-eleva-previsao-da-inflacao-para-518-em-2026",
+      "status": "online",
+      "code": 200,
+      "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mercado-eleva-previsao-da-inflacao-para-518-em-2026"
+    },
+    {
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/nova-industria-brasil-sera-politica-de-estado-diz-ministro",
+      "status": "online",
+      "code": 200,
+      "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/nova-industria-brasil-sera-politica-de-estado-diz-ministro"
+    },
+    {
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pacote-fiscal-preve-aperto-em-limite-de-gastos-e-tributos-bancos",
+      "status": "online",
+      "code": 200,
+      "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pacote-fiscal-preve-aperto-em-limite-de-gastos-e-tributos-bancos"
+    },
+    {
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pacote-fiscal-preve-fundo-para-investimentos-com-economia-de-recursos",
+      "status": "online",
+      "code": 200,
+      "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pacote-fiscal-preve-fundo-para-investimentos-com-economia-de-recursos"
+    },
+    {
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/plataforma-gigante-chega-ao-pre-sal-e-petrobras-quer-ampliar-producao",
+      "status": "online",
+      "code": 200,
+      "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/plataforma-gigante-chega-ao-pre-sal-e-petrobras-quer-ampliar-producao"
+    },
+    {
+      "url": "https://cfc.org.br/noticias/reforma-tributaria-e-protagonismo-dos-profissionais-da-contabilidade-sao-destaques-da-rbc-no-281/",
+      "status": "online",
+      "code": 200,
+      "finalUrl": "https://cfc.org.br/noticias/reforma-tributaria-e-protagonismo-dos-profissionais-da-contabilidade-sao-destaques-da-rbc-no-281/"
+    },
+    {
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/trabuco-defende-ajustes-continuos-e-preve-divida-mais-barata",
+      "status": "online",
+      "code": 200,
+      "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/trabuco-defende-ajustes-continuos-e-preve-divida-mais-barata"
+    },
+    {
+      "url": "https://cfc.org.br/noticias/guia-de-custos-avanca-nos-estados-e-fortalece-o-papel-da-contabilidade-publica-na-qualidade-do-gasto/",
+      "status": "online",
+      "code": 200,
+      "finalUrl": "https://cfc.org.br/noticias/guia-de-custos-avanca-nos-estados-e-fortalece-o-papel-da-contabilidade-publica-na-qualidade-do-gasto/"
+    },
+    {
       "url": "https://cfc.org.br/noticias/cfc-e-tse-discutem-cooperacao-para-a-transparencia-nas-contas-partidarias-e-eleitorais/",
       "status": "online",
       "code": 200,
       "finalUrl": "https://cfc.org.br/noticias/cfc-e-tse-discutem-cooperacao-para-a-transparencia-nas-contas-partidarias-e-eleitorais/"
     },
     {
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/cibercrime-provoca-perdas-de-ate-r-578-bilhoes-no-pib-brasileiro",
+      "url": "https://cfc.org.br/noticias/dezembro-e-o-ultimo-mes-para-o-cumprimento-da-pontuacao-do-pepc/",
       "status": "online",
       "code": 200,
-      "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/cibercrime-provoca-perdas-de-ate-r-578-bilhoes-no-pib-brasileiro"
+      "finalUrl": "https://cfc.org.br/noticias/dezembro-e-o-ultimo-mes-para-o-cumprimento-da-pontuacao-do-pepc/"
+    },
+    {
+      "url": "https://cfc.org.br/noticias/entidades-contabeis-assinam-mocao-em-reconhecimento-a-pericia-contabil-brasileira/",
+      "status": "online",
+      "code": 200,
+      "finalUrl": "https://cfc.org.br/noticias/entidades-contabeis-assinam-mocao-em-reconhecimento-a-pericia-contabil-brasileira/"
     },
     {
       "url": "https://cfc.org.br/noticias/eqt-2-2026-resultado-preliminar-da-prova-discursiva-ja-esta-disponivel/",
@@ -389,100 +473,16 @@
       "finalUrl": "https://cfc.org.br/noticias/eqt-2-2026-resultado-preliminar-da-prova-discursiva-ja-esta-disponivel/"
     },
     {
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/fim-da-escala-6x1-governo-publica-regras-para-jornadas-especiais",
-      "status": "online",
-      "code": 200,
-      "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/fim-da-escala-6x1-governo-publica-regras-para-jornadas-especiais"
-    },
-    {
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ibge-pobreza-atinge-menor-valor-da-serie-historica",
-      "status": "online",
-      "code": 200,
-      "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ibge-pobreza-atinge-menor-valor-da-serie-historica"
-    },
-    {
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/nivel-de-ocupacao-de-idosos-cresce-e-o-mais-alto-da-serie-historica",
-      "status": "online",
-      "code": 200,
-      "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/nivel-de-ocupacao-de-idosos-cresce-e-o-mais-alto-da-serie-historica"
-    },
-    {
       "url": "https://cfc.org.br/noticias/__trashed/",
       "status": "online",
       "code": 200,
       "finalUrl": "https://cfc.org.br/noticias/__trashed/"
     },
     {
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bolsa-familia-governo-antecipa-e-unifica-parcelas-para-10-de-dezembro",
-      "status": "online",
-      "code": 200,
-      "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bolsa-familia-governo-antecipa-e-unifica-parcelas-para-10-de-dezembro"
-    },
-    {
-      "url": "https://cfc.org.br/noticias/contabilidade-ganha-destaque-no-mercado-e-abre-caminho-para-carreiras-com-salarios-de-ate-r-935-mil-em-2027/",
-      "status": "online",
-      "code": 200,
-      "finalUrl": "https://cfc.org.br/noticias/contabilidade-ganha-destaque-no-mercado-e-abre-caminho-para-carreiras-com-salarios-de-ate-r-935-mil-em-2027/"
-    },
-    {
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-dispara-177-e-fecha-r-568-em-dia-de-tensao-fiscal",
-      "status": "online",
-      "code": 200,
-      "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-dispara-177-e-fecha-r-568-em-dia-de-tensao-fiscal"
-    },
-    {
       "url": "https://cfc.org.br/noticias/enciclopedia-da-pericia-contabil-fortalece-a-producao-cientifica-e-amplia-perspectivas-de-atuacao-profissional/",
       "status": "online",
       "code": 200,
       "finalUrl": "https://cfc.org.br/noticias/enciclopedia-da-pericia-contabil-fortalece-a-producao-cientifica-e-amplia-perspectivas-de-atuacao-profissional/"
-    },
-    {
-      "url": "https://cfc.org.br/noticias/enciclopedia-inedita-e-lancada-em-evento-de-pericia/",
-      "status": "online",
-      "code": 200,
-      "finalUrl": "https://cfc.org.br/noticias/enciclopedia-inedita-e-lancada-em-evento-de-pericia/"
-    },
-    {
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-anuncia-auxilio-ao-setor-aereo-com-credito-de-r-3-bilhoes",
-      "status": "online",
-      "code": 200,
-      "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-anuncia-auxilio-ao-setor-aereo-com-credito-de-r-3-bilhoes"
-    },
-    {
-      "url": "https://cfc.org.br/noticias/inovacao-tecnologica-e-valorizacao-dos-honorarios-periciais-pautam-debate-na-conferencia-nacional-de-pericia-contabil/",
-      "status": "online",
-      "code": 200,
-      "finalUrl": "https://cfc.org.br/noticias/inovacao-tecnologica-e-valorizacao-dos-honorarios-periciais-pautam-debate-na-conferencia-nacional-de-pericia-contabil/"
-    },
-    {
-      "url": "https://cfc.org.br/noticias/palestra-magna-aborda-rigor-tecnico-e-responsabilidade-na-elaboracao-do-laudo-pericial-contabil/",
-      "status": "online",
-      "code": 200,
-      "finalUrl": "https://cfc.org.br/noticias/palestra-magna-aborda-rigor-tecnico-e-responsabilidade-na-elaboracao-do-laudo-pericial-contabil/"
-    },
-    {
-      "url": "https://cfc.org.br/noticias/cnpc-pericia-contabil-amplia-atuacao-na-justica-e-exige-conhecimento-tecnico-investigacao-e-atualizacao-profissional/",
-      "status": "online",
-      "code": 200,
-      "finalUrl": "https://cfc.org.br/noticias/cnpc-pericia-contabil-amplia-atuacao-na-justica-e-exige-conhecimento-tecnico-investigacao-e-atualizacao-profissional/"
-    },
-    {
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/politicas-ampliam-participacao-feminina-e-transformam-instituicoes",
-      "status": "online",
-      "code": 200,
-      "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/politicas-ampliam-participacao-feminina-e-transformam-instituicoes"
-    },
-    {
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/populacao-pode-opinar-sobre-plano-de-aeroportos-para-proximos-30-anos",
-      "status": "online",
-      "code": 200,
-      "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/populacao-pode-opinar-sobre-plano-de-aeroportos-para-proximos-30-anos"
-    },
-    {
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/producao-industrial-recua-02-em-outubro",
-      "status": "online",
-      "code": 200,
-      "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/producao-industrial-recua-02-em-outubro"
     },
     {
       "url": "https://cfc.org.br/noticias/simulacao-de-casos-praticos-das-rotinas-dos-peritos-e-apresentada-na-cnpc/",
