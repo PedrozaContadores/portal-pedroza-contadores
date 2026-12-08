@@ -1,8 +1,8 @@
 {
-  "checkedAt": "2026-12-07T23:54:02.262Z",
+  "checkedAt": "2026-12-08T22:00:14.689Z",
   "total": 100,
-  "online": 75,
-  "alerts": 25,
+  "online": 76,
+  "alerts": 24,
   "results": [
     {
       "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
@@ -120,9 +120,9 @@
     },
     {
       "url": "https://pge.rj.gov.br/divida-ativa-certidao-de-regularidade-fiscal",
-      "status": "erro",
-      "code": 0,
-      "message": "fetch failed"
+      "status": "online",
+      "code": 200,
+      "finalUrl": "https://pge.rj.gov.br/divida-ativa-certidao-conjunta-de-regularidade-fiscal-do-estado-do-rio-de-janeiro-ccrf"
     },
     {
       "url": "https://dief.rio.rj.gov.br/dief/asp/issdpni/default.asp",
@@ -371,6 +371,72 @@
       "finalUrl": "https://solucoes.receita.fazenda.gov.br/Servicos/certidaointernet/PJ/Emitir"
     },
     {
+      "url": "https://cfc.org.br/noticias/atuacao-brasileira-na-aic-fortalece-cooperacao-internacional-e-amplia-perspectivas-para-a-profissao-contabil/",
+      "status": "online",
+      "code": 200,
+      "finalUrl": "https://cfc.org.br/noticias/atuacao-brasileira-na-aic-fortalece-cooperacao-internacional-e-amplia-perspectivas-para-a-profissao-contabil/"
+    },
+    {
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bndes-e-ipea-firmam-convenio-para-monitorar-acoes-do-fundo-rio-doce",
+      "status": "online",
+      "code": 200,
+      "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bndes-e-ipea-firmam-convenio-para-monitorar-acoes-do-fundo-rio-doce"
+    },
+    {
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-emprega-mais-jovens-inexperientes-que-paises-da-america-latina",
+      "status": "online",
+      "code": 200,
+      "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-emprega-mais-jovens-inexperientes-que-paises-da-america-latina"
+    },
+    {
+      "url": "https://cfc.org.br/noticias/cfc-encerra-calendario-de-reunioes-plenarias-de-2026-com-avancos-para-a-profissao-contabil/",
+      "status": "online",
+      "code": 200,
+      "finalUrl": "https://cfc.org.br/noticias/cfc-encerra-calendario-de-reunioes-plenarias-de-2026-com-avancos-para-a-profissao-contabil/"
+    },
+    {
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/comercio-varia-01-em-outubro-e-soma-tres-meses-de-estabilidade",
+      "status": "online",
+      "code": 200,
+      "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/comercio-varia-01-em-outubro-e-soma-tres-meses-de-estabilidade"
+    },
+    {
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-amplia-renegociacao-de-divida-rural-entenda",
+      "status": "online",
+      "code": 200,
+      "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-amplia-renegociacao-de-divida-rural-entenda"
+    },
+    {
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-do-df-propoe-federalizacao-ou-privatizacao-do-brb",
+      "status": "online",
+      "code": 200,
+      "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-do-df-propoe-federalizacao-ou-privatizacao-do-brb"
+    },
+    {
+      "url": "https://cfc.org.br/noticias/honra-e-reconhecimento-cfc-homenageia-personalidades-que-contribuem-para-o-fortalecimento-da-contabilidade-brasileira/",
+      "status": "online",
+      "code": 200,
+      "finalUrl": "https://cfc.org.br/noticias/honra-e-reconhecimento-cfc-homenageia-personalidades-que-contribuem-para-o-fortalecimento-da-contabilidade-brasileira/"
+    },
+    {
+      "url": "https://cfc.org.br/noticias/prazo-para-recursos-contra-resultado-da-prova-discursiva-nesta-terca-feira/",
+      "status": "online",
+      "code": 200,
+      "finalUrl": "https://cfc.org.br/noticias/prazo-para-recursos-contra-resultado-da-prova-discursiva-nesta-terca-feira/"
+    },
+    {
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/recursos-esquecidos-em-bancos-chegam-r-63-bi-veja-como-resgatar",
+      "status": "online",
+      "code": 200,
+      "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/recursos-esquecidos-em-bancos-chegam-r-63-bi-veja-como-resgatar"
+    },
+    {
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/tesouro-anuncia-primeira-oferta-de-titulos-da-divida-no-mercado-chines",
+      "status": "online",
+      "code": 200,
+      "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/tesouro-anuncia-primeira-oferta-de-titulos-da-divida-no-mercado-chines"
+    },
+    {
       "url": "https://cfc.org.br/noticias/3a-edicao-do-exame-de-suficiencia-confira-os-locais-de-prova-e-as-orientacoes-para-este-domingo/",
       "status": "online",
       "code": 200,
@@ -389,58 +455,16 @@
       "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-apenas-024-com-reacao-pacote-fiscal"
     },
     {
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/fim-das-bets-tem-apoio-de-67-dos-brasileiros-aponta-pesquisa",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pix-bate-recorde-e-supera-330-milhoes-de-transacoes-em-um-dia",
       "status": "online",
       "code": 200,
-      "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/fim-das-bets-tem-apoio-de-67-dos-brasileiros-aponta-pesquisa"
-    },
-    {
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-prepara-cobranca-de-iof-sobre-titulos-isentos-como-lci-e-lca",
-      "status": "online",
-      "code": 200,
-      "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-prepara-cobranca-de-iof-sobre-titulos-isentos-como-lci-e-lca"
-    },
-    {
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mercado-eleva-previsao-da-inflacao-para-518-em-2026",
-      "status": "online",
-      "code": 200,
-      "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mercado-eleva-previsao-da-inflacao-para-518-em-2026"
-    },
-    {
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/nova-industria-brasil-sera-politica-de-estado-diz-ministro",
-      "status": "online",
-      "code": 200,
-      "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/nova-industria-brasil-sera-politica-de-estado-diz-ministro"
-    },
-    {
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pacote-fiscal-preve-aperto-em-limite-de-gastos-e-tributos-bancos",
-      "status": "online",
-      "code": 200,
-      "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pacote-fiscal-preve-aperto-em-limite-de-gastos-e-tributos-bancos"
-    },
-    {
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pacote-fiscal-preve-fundo-para-investimentos-com-economia-de-recursos",
-      "status": "online",
-      "code": 200,
-      "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pacote-fiscal-preve-fundo-para-investimentos-com-economia-de-recursos"
-    },
-    {
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/plataforma-gigante-chega-ao-pre-sal-e-petrobras-quer-ampliar-producao",
-      "status": "online",
-      "code": 200,
-      "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/plataforma-gigante-chega-ao-pre-sal-e-petrobras-quer-ampliar-producao"
+      "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pix-bate-recorde-e-supera-330-milhoes-de-transacoes-em-um-dia"
     },
     {
       "url": "https://cfc.org.br/noticias/reforma-tributaria-e-protagonismo-dos-profissionais-da-contabilidade-sao-destaques-da-rbc-no-281/",
       "status": "online",
       "code": 200,
       "finalUrl": "https://cfc.org.br/noticias/reforma-tributaria-e-protagonismo-dos-profissionais-da-contabilidade-sao-destaques-da-rbc-no-281/"
-    },
-    {
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/trabuco-defende-ajustes-continuos-e-preve-divida-mais-barata",
-      "status": "online",
-      "code": 200,
-      "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/trabuco-defende-ajustes-continuos-e-preve-divida-mais-barata"
     },
     {
       "url": "https://cfc.org.br/noticias/guia-de-custos-avanca-nos-estados-e-fortalece-o-papel-da-contabilidade-publica-na-qualidade-do-gasto/",
@@ -461,34 +485,10 @@
       "finalUrl": "https://cfc.org.br/noticias/dezembro-e-o-ultimo-mes-para-o-cumprimento-da-pontuacao-do-pepc/"
     },
     {
-      "url": "https://cfc.org.br/noticias/entidades-contabeis-assinam-mocao-em-reconhecimento-a-pericia-contabil-brasileira/",
-      "status": "online",
-      "code": 200,
-      "finalUrl": "https://cfc.org.br/noticias/entidades-contabeis-assinam-mocao-em-reconhecimento-a-pericia-contabil-brasileira/"
-    },
-    {
       "url": "https://cfc.org.br/noticias/eqt-2-2026-resultado-preliminar-da-prova-discursiva-ja-esta-disponivel/",
       "status": "online",
       "code": 200,
       "finalUrl": "https://cfc.org.br/noticias/eqt-2-2026-resultado-preliminar-da-prova-discursiva-ja-esta-disponivel/"
-    },
-    {
-      "url": "https://cfc.org.br/noticias/__trashed/",
-      "status": "online",
-      "code": 200,
-      "finalUrl": "https://cfc.org.br/noticias/__trashed/"
-    },
-    {
-      "url": "https://cfc.org.br/noticias/enciclopedia-da-pericia-contabil-fortalece-a-producao-cientifica-e-amplia-perspectivas-de-atuacao-profissional/",
-      "status": "online",
-      "code": 200,
-      "finalUrl": "https://cfc.org.br/noticias/enciclopedia-da-pericia-contabil-fortalece-a-producao-cientifica-e-amplia-perspectivas-de-atuacao-profissional/"
-    },
-    {
-      "url": "https://cfc.org.br/noticias/simulacao-de-casos-praticos-das-rotinas-dos-peritos-e-apresentada-na-cnpc/",
-      "status": "online",
-      "code": 200,
-      "finalUrl": "https://cfc.org.br/noticias/simulacao-de-casos-praticos-das-rotinas-dos-peritos-e-apresentada-na-cnpc/"
     },
     {
       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/cadastros/cnpj",
