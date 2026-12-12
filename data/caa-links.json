@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-11T03:36:42.256Z",
+  "checkedAt": "2026-12-12T03:28:04.676Z",
   "total": 100,
   "online": 73,
   "alerts": 27,
@@ -36,15 +36,15 @@
     },
     {
       "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/legislacao/legislacao",
-      "status": "online",
-      "code": 200,
-      "finalUrl": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/legislacao/legislacao"
+      "status": "erro",
+      "code": 0,
+      "message": "fetch failed"
     },
     {
       "url": "https://www.gov.br/sped/pt-br",
-      "status": "online",
-      "code": 200,
-      "finalUrl": "https://www.gov.br/sped/pt-br"
+      "status": "erro",
+      "code": 0,
+      "message": "fetch failed"
     },
     {
       "url": "https://www.gov.br/sped/pt-br/assuntos/escrituracoes-digitais/ecd",
@@ -156,9 +156,9 @@
     },
     {
       "url": "https://www.gov.br/pt-br/servicos/emitir-certidao-de-regularidade-fiscal-perante-a-fazenda-nacional",
-      "status": "online",
-      "code": 200,
-      "finalUrl": "https://www.gov.br/pt-br/servicos/emitir-certidao-de-regularidade-fiscal-perante-a-fazenda-nacional"
+      "status": "erro",
+      "code": 0,
+      "message": "fetch failed"
     },
     {
       "url": "https://certidao-unificada.cjf.jus.br/",
@@ -186,9 +186,9 @@
     },
     {
       "url": "https://www.gov.br/ibama/pt-br/servicos/certidoes",
-      "status": "alerta",
-      "code": 404,
-      "finalUrl": "https://www.gov.br/ibama/pt-br/servicos/certidoes"
+      "status": "erro",
+      "code": 0,
+      "message": "fetch failed"
     },
     {
       "url": "https://servicos.ibama.gov.br/ctf/publico/areasembargadas/ConsultaPublicaAreasEmbargadas.php",
@@ -198,9 +198,9 @@
     },
     {
       "url": "https://www3.cfc.org.br/spw/ConsultaNacionalCFC/cfc/consultaprofissional.aspx",
-      "status": "erro",
-      "code": 0,
-      "message": "fetch failed"
+      "status": "online",
+      "code": 200,
+      "finalUrl": "https://www3.cfc.org.br/spw/ConsultaNacionalCFC/cfc/consultaprofissional.aspx"
     },
     {
       "url": "https://www.crc.org.br/servicos/registro",
@@ -272,7 +272,7 @@
       "url": "https://notacarioca.rio.gov.br/",
       "status": "online",
       "code": 200,
-      "finalUrl": "https://notacarioca.rio.gov.br/capa.aspx"
+      "finalUrl": "https://notacarioca.rio.gov.br/"
     },
     {
       "url": "https://www.rio.rj.gov.br/web/smf/iss",
@@ -324,9 +324,9 @@
     },
     {
       "url": "https://www.gov.br/pt-br/servicos/declarar-apuracoes-mensais-do-simples-nacional",
-      "status": "erro",
-      "code": 0,
-      "message": "fetch failed"
+      "status": "online",
+      "code": 200,
+      "finalUrl": "https://www.gov.br/pt-br/servicos/declarar-apuracoes-mensais-do-simples-nacional"
     },
     {
       "url": "https://www8.receita.fazenda.gov.br/SimplesNacional/Servicos/Grupo.aspx?grp=5",
@@ -371,22 +371,64 @@
       "finalUrl": "https://solucoes.receita.fazenda.gov.br/Servicos/certidaointernet/PJ/Emitir"
     },
     {
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/abono-salarial-2027-comeca-ser-pago-dia-15-de-fevereiro",
+      "url": "https://cfc.org.br/noticias/3o-exame-de-suficiencia/",
       "status": "online",
       "code": 200,
-      "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/abono-salarial-2027-comeca-ser-pago-dia-15-de-fevereiro"
+      "finalUrl": "https://cfc.org.br/noticias/3o-exame-de-suficiencia/"
     },
     {
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasileiros-viajaram-mais-em-2025-e-gasto-com-turismo-bateu-recorde",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/aneel-aprova-tarifa-por-horario-para-unidades-com-alto-consumo",
       "status": "online",
       "code": 200,
-      "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasileiros-viajaram-mais-em-2025-e-gasto-com-turismo-bateu-recorde"
+      "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/aneel-aprova-tarifa-por-horario-para-unidades-com-alto-consumo"
     },
     {
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/camara-do-df-aprova-projetos-que-autorizam-vender-ou-federalizar-brb",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/atividade-economica-cresce-01-em-outubro-informa-bc",
       "status": "online",
       "code": 200,
-      "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/camara-do-df-aprova-projetos-que-autorizam-vender-ou-federalizar-brb"
+      "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/atividade-economica-cresce-01-em-outubro-informa-bc"
+    },
+    {
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/cmn-amplia-limite-de-credito-estados-e-municipios-em-r-1-bilhao",
+      "status": "online",
+      "code": 200,
+      "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/cmn-amplia-limite-de-credito-estados-e-municipios-em-r-1-bilhao"
+    },
+    {
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/confianca-da-industria-sobe-2-pontos-em-dezembro-mas-segue-baixa",
+      "status": "online",
+      "code": 200,
+      "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/confianca-da-industria-sobe-2-pontos-em-dezembro-mas-segue-baixa"
+    },
+    {
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-para-r-575-nesta-sexta-feira-mas-sobe-074-na-semana",
+      "status": "online",
+      "code": 200,
+      "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-para-r-575-nesta-sexta-feira-mas-sobe-074-na-semana"
+    },
+    {
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/escala-5x2-portaria-estende-compensacao-de-folgas-mais-categorias",
+      "status": "online",
+      "code": 200,
+      "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/escala-5x2-portaria-estende-compensacao-de-folgas-mais-categorias"
+    },
+    {
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-bloqueou-mais-de-126-mil-sites-de-apostas-ilegais-em-2026",
+      "status": "online",
+      "code": 200,
+      "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-bloqueou-mais-de-126-mil-sites-de-apostas-ilegais-em-2026"
+    },
+    {
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/inflacao-oficial-fica-em-036-em-novembro-puxada-por-alimentos",
+      "status": "online",
+      "code": 200,
+      "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/inflacao-oficial-fica-em-036-em-novembro-puxada-por-alimentos"
+    },
+    {
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/inpc-inflacao-que-corrige-salarios-acumula-489-em-12-meses",
+      "status": "online",
+      "code": 200,
+      "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/inpc-inflacao-que-corrige-salarios-acumula-489-em-12-meses"
     },
     {
       "url": "https://cfc.org.br/noticias/cfc-celebra-80-anos-com-reconhecimento-a-pesquisa-cientifica-e-valorizacao-de-autores-da-contabilidade-brasileira/",
@@ -407,12 +449,6 @@
       "finalUrl": "https://cfc.org.br/noticias/cfc-reune-autores-e-influenciadores-para-construir-uma-nova-era-da-contabilidade-brasileira/"
     },
     {
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/desoneracao-de-gasolina-e-etanol-e-prorrogada-ate-fim-do-ano",
-      "status": "online",
-      "code": 200,
-      "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/desoneracao-de-gasolina-e-etanol-e-prorrogada-ate-fim-do-ano"
-    },
-    {
       "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-sobe-171-e-fecha-proximo-de-r-580-em-dia-de-aversao-ao-risco",
       "status": "online",
       "code": 200,
@@ -423,24 +459,6 @@
       "status": "online",
       "code": 200,
       "finalUrl": "https://cfc.org.br/noticias/em-dialogo-com-influenciadores-cfc-recebe-propostas-para-construir-uma-nova-era-da-contabilidade-brasileira/"
-    },
-    {
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/fazenda-trabuco-mantera-chefes-da-receita-federal-e-da-pgfn",
-      "status": "online",
-      "code": 200,
-      "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/fazenda-trabuco-mantera-chefes-da-receita-federal-e-da-pgfn"
-    },
-    {
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/gas-do-povo-libera-vale-recarga-para-46-milhoes-de-familias",
-      "status": "online",
-      "code": 200,
-      "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/gas-do-povo-libera-vale-recarga-para-46-milhoes-de-familias"
-    },
-    {
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/inss-alerta-para-golpes-relacionados-prova-de-vida",
-      "status": "online",
-      "code": 200,
-      "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/inss-alerta-para-golpes-relacionados-prova-de-vida"
     },
     {
       "url": "https://cfc.org.br/noticias/no-senado-presidente-do-cfc-defende-qualidade-do-gasto-publico-e-protagonismo-da-contabilidade-nas-decisoes-do-pais/",
@@ -461,18 +479,6 @@
       "finalUrl": "https://cfc.org.br/noticias/rbc-estabelece-limitacoes-para-uso-da-ia-e-define-prioridades-para-2027/"
     },
     {
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/servicos-caem-03-em-outubro-afetados-pelo-fim-de-propaganda-de-bets",
-      "status": "online",
-      "code": 200,
-      "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/servicos-caem-03-em-outubro-afetados-pelo-fim-de-propaganda-de-bets"
-    },
-    {
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/trabalho-temporario-nao-implica-perda-do-bolsa-familia-diz-ministro",
-      "status": "online",
-      "code": 200,
-      "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/trabalho-temporario-nao-implica-perda-do-bolsa-familia-diz-ministro"
-    },
-    {
       "url": "https://cfc.org.br/noticias/ayres-britto-destaca-seguranca-juridica-na-auditoria-independente-em-evento-no-cfc/",
       "status": "online",
       "code": 200,
@@ -485,16 +491,10 @@
       "finalUrl": "https://cfc.org.br/noticias/cfc-inspira-2026-sete-projetos-sao-premiados-por-transformar-ideias-em-solucoes-institucionais/"
     },
     {
-      "url": "https://cfc.org.br/noticias/joaquim-bezerra-destaca-desafios-da-reforma-tributaria-em-entrevista-a-record/",
-      "status": "online",
-      "code": 200,
-      "finalUrl": "https://cfc.org.br/noticias/joaquim-bezerra-destaca-desafios-da-reforma-tributaria-em-entrevista-a-record/"
-    },
-    {
       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/cadastros/cnpj",
-      "status": "erro",
-      "code": 0,
-      "message": "fetch failed"
+      "status": "alerta",
+      "code": 404,
+      "finalUrl": "https://www.gov.br/receitafederal/pt-br/assuntos/cadastros/cnpj"
     },
     {
       "url": "https://www.gov.br/empresas-e-negocios/pt-br/redesim",
@@ -546,9 +546,9 @@
     },
     {
       "url": "https://www.gov.br/trabalho-e-emprego/pt-br/servicos/empregador/fgtsdigital",
-      "status": "erro",
-      "code": 0,
-      "message": "fetch failed"
+      "status": "online",
+      "code": 200,
+      "finalUrl": "https://www.gov.br/trabalho-e-emprego/pt-br/servicos/empregador/fgtsdigital"
     },
     {
       "url": "https://www.gov.br/trabalho-e-emprego/pt-br",

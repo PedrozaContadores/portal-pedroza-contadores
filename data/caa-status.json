@@ -1,8 +1,8 @@
 {
   "version": "2.0.0",
   "status": "concluido-com-alertas",
-  "startedAt": "2026-12-11T03:33:47.437Z",
-  "finishedAt": "2026-12-11T03:36:42.263Z",
+  "startedAt": "2026-12-12T03:25:43.712Z",
+  "finishedAt": "2026-12-12T03:28:04.684Z",
   "executions": [
     {
       "script": "scripts/atualizar-legislacao.mjs",
@@ -39,7 +39,7 @@
         "missing": false,
         "items": 17,
         "urls": 17,
-        "hash": "8d4363ca70ccdf56123c98f1c4114cc64f6c747289d1c507ad6a7813b0acabd3",
+        "hash": "3dedaa0fbac532b833c1b242e5ef51a3e926dec4af5ba93508167f8993c7b679",
         "errors": [],
         "nonOfficial": []
       },
@@ -57,7 +57,7 @@
         "missing": false,
         "items": 20,
         "urls": 17,
-        "hash": "ae135e9a9c5bcb3186f1c7d44092b4a47501192b7e076efbb5eaad3709f3d66f",
+        "hash": "bd501f732baec1666eb80406f8a8a28f37f2eef745ad6a2c945b14138ba0e5f6",
         "errors": [],
         "nonOfficial": []
       },
@@ -68,7 +68,7 @@
         "missing": false,
         "items": 24,
         "urls": 22,
-        "hash": "a6e94bad1a6e6cc55c0f09e86fdeb55085cd2d9760573b48a500a44e991713d1",
+        "hash": "122d004a6c50962289815bf1b8ddb90a067e5dfde126749c608be8591c894cb9",
         "errors": [],
         "nonOfficial": []
       },
@@ -90,7 +90,7 @@
         "missing": false,
         "items": 23,
         "urls": 20,
-        "hash": "a084b07b3ae3137f90d348ccdc208632aaed34c20d78781bd9b8673ba1441406",
+        "hash": "384f2644c82951adf5540809b03cfbcd9ff1adb141676ba18025c6bebcdaa9ba",
         "errors": [],
         "nonOfficial": []
       },
@@ -112,7 +112,7 @@
         "missing": false,
         "items": 15,
         "urls": 12,
-        "hash": "679e0af8be9131226daddd75d46da4eee45e80f899f8fc2b9a5e101fae4b2cb8",
+        "hash": "4e04409c96088500ad06da15ed725b19a069e0aab43c73c3d7c8aa3e592edd66",
         "errors": [],
         "nonOfficial": []
       },
@@ -130,7 +130,7 @@
     ]
   },
   "linkValidation": {
-    "checkedAt": "2026-12-11T03:36:42.256Z",
+    "checkedAt": "2026-12-12T03:28:04.676Z",
     "total": 100,
     "online": 73,
     "alerts": 27
