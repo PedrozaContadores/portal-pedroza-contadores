@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-16T04:49:18.323Z",
+  "checkedAt": "2026-12-16T19:59:35.618Z",
   "total": 100,
   "online": 73,
   "alerts": 27,
@@ -371,10 +371,34 @@
       "finalUrl": "https://solucoes.receita.fazenda.gov.br/Servicos/certidaointernet/PJ/Emitir"
     },
     {
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/publicada-lei-que-institui-imposto-para-big-techs",
+      "status": "online",
+      "code": 200,
+      "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/publicada-lei-que-institui-imposto-para-big-techs"
+    },
+    {
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-criou-56-milhoes-de-empregos-com-carteira-desde-2023-diz-mte",
+      "status": "online",
+      "code": 200,
+      "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-criou-56-milhoes-de-empregos-com-carteira-desde-2023-diz-mte"
+    },
+    {
       "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ebc-adota-medidas-para-implantar-escala-5x2-para-todos-os-empregados",
       "status": "online",
       "code": 200,
       "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ebc-adota-medidas-para-implantar-escala-5x2-para-todos-os-empregados"
+    },
+    {
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/escala-5x2-veja-o-que-muda-partir-desta-quarta-feira",
+      "status": "online",
+      "code": 200,
+      "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/escala-5x2-veja-o-que-muda-partir-desta-quarta-feira"
+    },
+    {
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/luiz-marinho-critica-resistencia-empresarial-reducao-da-jornada",
+      "status": "online",
+      "code": 200,
+      "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/luiz-marinho-critica-resistencia-empresarial-reducao-da-jornada"
     },
     {
       "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/um-dia-da-mudanca-mais-da-metade-de-acordos-preve-escala-5x2",
@@ -389,12 +413,6 @@
       "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bolsa-volta-cair-e-fecha-no-menor-nivel-desde-janeiro"
     },
     {
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/fundo-amazonia-destina-r-96-milhoes-para-projetos-sustentaveis",
-      "status": "online",
-      "code": 200,
-      "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/fundo-amazonia-destina-r-96-milhoes-para-projetos-sustentaveis"
-    },
-    {
       "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/minha-casa-minha-vida-soma-29-milhoes-de-moradias-contratadas",
       "status": "online",
       "code": 200,
@@ -405,18 +423,6 @@
       "status": "online",
       "code": 200,
       "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mudanca-aprovada-no-congresso-pode-cortar-300-mil-vagas-do-senai"
-    },
-    {
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mudancas-do-clima-casa-civil-estuda-auxilio-para-agricultura-familiar",
-      "status": "online",
-      "code": 200,
-      "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mudancas-do-clima-casa-civil-estuda-auxilio-para-agricultura-familiar"
-    },
-    {
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pib-do-brasil-deve-crescer-05-em-2027-projeta-cni",
-      "status": "online",
-      "code": 200,
-      "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pib-do-brasil-deve-crescer-05-em-2027-projeta-cni"
     },
     {
       "url": "https://cfc.org.br/noticias/prazo-para-recursos-contra-o-gabarito-preliminar-do-3o-exame-de-suficiencia-de-2026-segue-ate-quinta-feira-17/",
@@ -441,12 +447,6 @@
       "status": "online",
       "code": 200,
       "finalUrl": "https://cfc.org.br/noticias/conselhao-faz-balanco-de-2026-e-debate-prioridades-para-2027/"
-    },
-    {
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-sobe-040-e-fecha-r-577-com-pressao-externa",
-      "status": "online",
-      "code": 200,
-      "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-sobe-040-e-fecha-r-577-com-pressao-externa"
     },
     {
       "url": "https://cfc.org.br/noticias/gabarito-preliminar-do-3o-exame-de-suficiencia-de-2026-ja-esta-disponivel/",
@@ -516,9 +516,9 @@
     },
     {
       "url": "https://www.gov.br/empresas-e-negocios/pt-br/empreendedor",
-      "status": "online",
-      "code": 200,
-      "finalUrl": "https://www.gov.br/empresas-e-negocios/pt-br/empreendedor"
+      "status": "erro",
+      "code": 0,
+      "message": "fetch failed"
     },
     {
       "url": "https://www8.receita.fazenda.gov.br/SimplesNacional/",
@@ -540,9 +540,9 @@
     },
     {
       "url": "https://sd.maisemprego.mte.gov.br/sdweb/empregadorweb/index.jsf",
-      "status": "erro",
-      "code": 0,
-      "message": "fetch failed"
+      "status": "online",
+      "code": 200,
+      "finalUrl": "https://sd.maisemprego.mte.gov.br/sdweb/empregadorweb/index.jsf"
     },
     {
       "url": "https://www.gov.br/trabalho-e-emprego/pt-br/servicos/empregador/fgtsdigital",

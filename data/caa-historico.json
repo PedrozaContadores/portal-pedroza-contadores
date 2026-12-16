@@ -2,6 +2,66 @@
   "version": 1,
   "entries": [
     {
+      "id": "2026-12-16T19:56:12.142Z-c2c680f476",
+      "version": "2.0.0",
+      "startedAt": "2026-12-16T19:56:12.142Z",
+      "finishedAt": "2026-12-16T19:59:35.628Z",
+      "status": "concluido-com-alertas",
+      "changes": [
+        "biblioteca-tributaria",
+        "certidoes",
+        "obrigacoes",
+        "noticias"
+      ],
+      "datasets": {
+        "biblioteca-tributaria": {
+          "hash": "e8e9795a323aa22d9bb3e89764879bb075c5f4865a37b52b528a29e49f6d44c7",
+          "items": 17,
+          "available": true
+        },
+        "agenda-tributaria": {
+          "hash": null,
+          "items": 0,
+          "available": false
+        },
+        "certidoes": {
+          "hash": "4b682233ef3875f82118b0a89b8d6339dcb33a9ef77a34a4d71ed9eb47a6473b",
+          "items": 20,
+          "available": true
+        },
+        "obrigacoes": {
+          "hash": "9aa2cac0b6ced7b4c5a92788adb76d7ee5a53a3d43251a267fc0e8eced13ae42",
+          "items": 24,
+          "available": true
+        },
+        "conteudo-fiscal": {
+          "hash": "eac3440d489b92e68c8abf22264cc5fb2be6b16be76db9abdf4f427424102aef",
+          "items": 12,
+          "available": true
+        },
+        "noticias": {
+          "hash": "e37dc88c94ade49fa572344831ffe441c807d6e511afbf5858472388dfb9413f",
+          "items": 23,
+          "available": true
+        },
+        "formularios": {
+          "hash": "b665d964d5dd0f1a62e89f779fb6f7fae8e5cff68dd5aa45dbac311dcccf5919",
+          "items": 14,
+          "available": true
+        },
+        "tabelas": {
+          "hash": "71a6842ed058763a92d45a8c6aaaf63ccea792610859bd3c4a236ffdcf923a8a",
+          "items": 15,
+          "available": true
+        },
+        "pesquisa-global": {
+          "hash": "c640aec37a119897ba5554394922835bbba9274039aaee8c6e38845e4deed817",
+          "items": 125,
+          "available": true
+        }
+      }
+    },
+    {
       "id": "2026-12-16T04:46:14.787Z-5e6c16f96f",
       "version": "2.0.0",
       "startedAt": "2026-12-16T04:46:14.787Z",

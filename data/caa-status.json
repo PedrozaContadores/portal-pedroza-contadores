@@ -1,8 +1,8 @@
 {
   "version": "2.0.0",
   "status": "concluido-com-alertas",
-  "startedAt": "2026-12-16T04:46:14.787Z",
-  "finishedAt": "2026-12-16T04:49:18.331Z",
+  "startedAt": "2026-12-16T19:56:12.142Z",
+  "finishedAt": "2026-12-16T19:59:35.630Z",
   "executions": [
     {
       "script": "scripts/atualizar-legislacao.mjs",
@@ -39,7 +39,7 @@
         "missing": false,
         "items": 17,
         "urls": 17,
-        "hash": "96ba9396447b96c36667132c6ff41fd3c1b89cc9ea23eb24412029c7dab19c2b",
+        "hash": "e8e9795a323aa22d9bb3e89764879bb075c5f4865a37b52b528a29e49f6d44c7",
         "errors": [],
         "nonOfficial": []
       },
@@ -57,7 +57,7 @@
         "missing": false,
         "items": 20,
         "urls": 17,
-        "hash": "764a5baf2abecbf2cb692ed48aa2737cca19118a39524c8b22c57f55796dd1a6",
+        "hash": "4b682233ef3875f82118b0a89b8d6339dcb33a9ef77a34a4d71ed9eb47a6473b",
         "errors": [],
         "nonOfficial": []
       },
@@ -68,7 +68,7 @@
         "missing": false,
         "items": 24,
         "urls": 22,
-        "hash": "43da3d9f059263b7ad7e0b2625c387f226e39f9b8e075735729a2c9e89c69754",
+        "hash": "9aa2cac0b6ced7b4c5a92788adb76d7ee5a53a3d43251a267fc0e8eced13ae42",
         "errors": [],
         "nonOfficial": []
       },
@@ -90,7 +90,7 @@
         "missing": false,
         "items": 23,
         "urls": 20,
-        "hash": "58e78c7393a0d8ecc2b52ace75077231ca872b8fa76bc69d7db2cfc48da61425",
+        "hash": "e37dc88c94ade49fa572344831ffe441c807d6e511afbf5858472388dfb9413f",
         "errors": [],
         "nonOfficial": []
       },
@@ -130,7 +130,7 @@
     ]
   },
   "linkValidation": {
-    "checkedAt": "2026-12-16T04:49:18.323Z",
+    "checkedAt": "2026-12-16T19:59:35.618Z",
     "total": 100,
     "online": 73,
     "alerts": 27
@@ -139,7 +139,6 @@
     "biblioteca-tributaria",
     "certidoes",
     "obrigacoes",
-    "noticias",
-    "tabelas"
+    "noticias"
   ]
 }
