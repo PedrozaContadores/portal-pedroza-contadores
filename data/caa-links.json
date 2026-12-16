@@ -1,8 +1,8 @@
 {
-  "checkedAt": "2026-12-15T07:45:28.372Z",
+  "checkedAt": "2026-12-16T04:49:18.323Z",
   "total": 100,
-  "online": 74,
-  "alerts": 26,
+  "online": 73,
+  "alerts": 27,
   "results": [
     {
       "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
@@ -371,22 +371,76 @@
       "finalUrl": "https://solucoes.receita.fazenda.gov.br/Servicos/certidaointernet/PJ/Emitir"
     },
     {
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ajuste-fiscal-eleva-previsao-de-receitas-no-orcamento-em-r-151-bi",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ebc-adota-medidas-para-implantar-escala-5x2-para-todos-os-empregados",
       "status": "online",
       "code": 200,
-      "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ajuste-fiscal-eleva-previsao-de-receitas-no-orcamento-em-r-151-bi"
+      "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ebc-adota-medidas-para-implantar-escala-5x2-para-todos-os-empregados"
+    },
+    {
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/um-dia-da-mudanca-mais-da-metade-de-acordos-preve-escala-5x2",
+      "status": "online",
+      "code": 200,
+      "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/um-dia-da-mudanca-mais-da-metade-de-acordos-preve-escala-5x2"
+    },
+    {
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bolsa-volta-cair-e-fecha-no-menor-nivel-desde-janeiro",
+      "status": "online",
+      "code": 200,
+      "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bolsa-volta-cair-e-fecha-no-menor-nivel-desde-janeiro"
+    },
+    {
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/fundo-amazonia-destina-r-96-milhoes-para-projetos-sustentaveis",
+      "status": "online",
+      "code": 200,
+      "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/fundo-amazonia-destina-r-96-milhoes-para-projetos-sustentaveis"
+    },
+    {
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/minha-casa-minha-vida-soma-29-milhoes-de-moradias-contratadas",
+      "status": "online",
+      "code": 200,
+      "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/minha-casa-minha-vida-soma-29-milhoes-de-moradias-contratadas"
+    },
+    {
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mudanca-aprovada-no-congresso-pode-cortar-300-mil-vagas-do-senai",
+      "status": "online",
+      "code": 200,
+      "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mudanca-aprovada-no-congresso-pode-cortar-300-mil-vagas-do-senai"
+    },
+    {
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mudancas-do-clima-casa-civil-estuda-auxilio-para-agricultura-familiar",
+      "status": "online",
+      "code": 200,
+      "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mudancas-do-clima-casa-civil-estuda-auxilio-para-agricultura-familiar"
+    },
+    {
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pib-do-brasil-deve-crescer-05-em-2027-projeta-cni",
+      "status": "online",
+      "code": 200,
+      "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pib-do-brasil-deve-crescer-05-em-2027-projeta-cni"
+    },
+    {
+      "url": "https://cfc.org.br/noticias/prazo-para-recursos-contra-o-gabarito-preliminar-do-3o-exame-de-suficiencia-de-2026-segue-ate-quinta-feira-17/",
+      "status": "online",
+      "code": 200,
+      "finalUrl": "https://cfc.org.br/noticias/prazo-para-recursos-contra-o-gabarito-preliminar-do-3o-exame-de-suficiencia-de-2026-segue-ate-quinta-feira-17/"
+    },
+    {
+      "url": "https://cfc.org.br/noticias/presidente-do-cfc-aborda-qualidade-do-gasto-publico-em-artigo-publicado-no-congresso-em-foco/",
+      "status": "online",
+      "code": 200,
+      "finalUrl": "https://cfc.org.br/noticias/presidente-do-cfc-aborda-qualidade-do-gasto-publico-em-artigo-publicado-no-congresso-em-foco/"
+    },
+    {
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/tempo-medio-de-espera-do-inss-cai-para-21-dias-em-dezembro",
+      "status": "online",
+      "code": 200,
+      "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/tempo-medio-de-espera-do-inss-cai-para-21-dias-em-dezembro"
     },
     {
       "url": "https://cfc.org.br/noticias/conselhao-faz-balanco-de-2026-e-debate-prioridades-para-2027/",
       "status": "online",
       "code": 200,
       "finalUrl": "https://cfc.org.br/noticias/conselhao-faz-balanco-de-2026-e-debate-prioridades-para-2027/"
-    },
-    {
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dario-durigan-descarta-compra-do-brb-pela-caixa",
-      "status": "online",
-      "code": 200,
-      "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dario-durigan-descarta-compra-do-brb-pela-caixa"
     },
     {
       "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-sobe-040-e-fecha-r-577-com-pressao-externa",
@@ -401,52 +455,10 @@
       "finalUrl": "https://cfc.org.br/noticias/gabarito-preliminar-do-3o-exame-de-suficiencia-de-2026-ja-esta-disponivel/"
     },
     {
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/instituto-nacional-de-ia-comeca-funcionar-em-janeiro-no-recife",
-      "status": "online",
-      "code": 200,
-      "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/instituto-nacional-de-ia-comeca-funcionar-em-janeiro-no-recife"
-    },
-    {
       "url": "https://cfc.org.br/noticias/joaquim-bezerra-e-reeleito-por-aclamacao-para-a-coordenacao-do-forum-dos-conselhos-federais-de-profissoes-regulamentadas/",
       "status": "online",
       "code": 200,
       "finalUrl": "https://cfc.org.br/noticias/joaquim-bezerra-e-reeleito-por-aclamacao-para-a-coordenacao-do-forum-dos-conselhos-federais-de-profissoes-regulamentadas/"
-    },
-    {
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mercado-financeiro-eleva-previsao-da-inflacao-para-52-este-ano",
-      "status": "online",
-      "code": 200,
-      "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mercado-financeiro-eleva-previsao-da-inflacao-para-52-este-ano"
-    },
-    {
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/setor-de-livros-movimentou-r-4-bi-de-massa-salarial-em-2025-diz-cbl",
-      "status": "online",
-      "code": 200,
-      "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/setor-de-livros-movimentou-r-4-bi-de-massa-salarial-em-2025-diz-cbl"
-    },
-    {
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/solucao-definitiva-para-brb-sai-em-poucos-dias-diz-governadora-do-df",
-      "status": "online",
-      "code": 200,
-      "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/solucao-definitiva-para-brb-sai-em-poucos-dias-diz-governadora-do-df"
-    },
-    {
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/trabalhador-fica-so-com-15-do-valor-da-industria-de-superchip-de-ia",
-      "status": "online",
-      "code": 200,
-      "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/trabalhador-fica-so-com-15-do-valor-da-industria-de-superchip-de-ia"
-    },
-    {
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/china-habilita-mais-sete-frigorificos-brasileiros-para-exportacao",
-      "status": "online",
-      "code": 200,
-      "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/china-habilita-mais-sete-frigorificos-brasileiros-para-exportacao"
-    },
-    {
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/saiba-como-escolher-brinquedos-seguros-para-as-criancas-neste-natal",
-      "status": "online",
-      "code": 200,
-      "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/saiba-como-escolher-brinquedos-seguros-para-as-criancas-neste-natal"
     },
     {
       "url": "https://cfc.org.br/noticias/3o-exame-de-suficiencia/",
@@ -465,18 +477,6 @@
       "status": "online",
       "code": 200,
       "finalUrl": "https://cfc.org.br/noticias/cfc-celebra-80-anos-com-reconhecimento-a-pesquisa-cientifica-e-valorizacao-de-autores-da-contabilidade-brasileira/"
-    },
-    {
-      "url": "https://cfc.org.br/noticias/cfc-reune-autores-e-influenciadores-para-construir-uma-nova-era-da-contabilidade-brasileira/",
-      "status": "online",
-      "code": 200,
-      "finalUrl": "https://cfc.org.br/noticias/cfc-reune-autores-e-influenciadores-para-construir-uma-nova-era-da-contabilidade-brasileira/"
-    },
-    {
-      "url": "https://cfc.org.br/noticias/em-dialogo-com-influenciadores-cfc-recebe-propostas-para-construir-uma-nova-era-da-contabilidade-brasileira/",
-      "status": "online",
-      "code": 200,
-      "finalUrl": "https://cfc.org.br/noticias/em-dialogo-com-influenciadores-cfc-recebe-propostas-para-construir-uma-nova-era-da-contabilidade-brasileira/"
     },
     {
       "url": "https://cfc.org.br/noticias/no-senado-presidente-do-cfc-defende-qualidade-do-gasto-publico-e-protagonismo-da-contabilidade-nas-decisoes-do-pais/",
@@ -540,9 +540,9 @@
     },
     {
       "url": "https://sd.maisemprego.mte.gov.br/sdweb/empregadorweb/index.jsf",
-      "status": "online",
-      "code": 200,
-      "finalUrl": "https://sd.maisemprego.mte.gov.br/sdweb/empregadorweb/index.jsf"
+      "status": "erro",
+      "code": 0,
+      "message": "fetch failed"
     },
     {
       "url": "https://www.gov.br/trabalho-e-emprego/pt-br/servicos/empregador/fgtsdigital",
