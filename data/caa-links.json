@@ -1,8 +1,8 @@
 {
-  "checkedAt": "2026-12-16T19:59:35.618Z",
+  "checkedAt": "2026-12-17T16:42:33.623Z",
   "total": 100,
-  "online": 73,
-  "alerts": 27,
+  "online": 75,
+  "alerts": 25,
   "results": [
     {
       "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
@@ -150,9 +150,9 @@
     },
     {
       "url": "https://consulta-crf.caixa.gov.br/consultacrf/pages/consultaEmpregador.jsf",
-      "status": "erro",
-      "code": 0,
-      "message": "fetch failed"
+      "status": "online",
+      "code": 200,
+      "finalUrl": "https://validate.perfdrive.com/6bb2ea3dcea195872004d4a1d1c35bcf/?ssa=eff9bf20-4d0a-4f90-9ea4-ce98132cad49&ssb=81658257504&ssc=https%3A%2F%2Fconsulta-crf.caixa.gov.br%2Fconsultacrf%2Fpages%2FconsultaEmpregador.jsf&ssi=73cd6c01-c1w7-4e65-ad88-787772029bbb&ssk=botmanager_support@radware.com&ssm=42953332919887261102132030803856&ssn=6c0afe1cb2ed19d61596060d99607f1e017068acfed5-5461-4156-87b42a&sso=1de5a9a5-082c9df7b16caa1b210fe18040001f3d30baa4590a2dc2cd&ssp=97784603741797525809179756781312820&ssq=62222712561634144336725616816806380712799&ssr=NC4xNTQuMjcuNjY=&sst=Portal-Pedroza-CAA/2.0.0&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwYTRlMTZlYzAtMTA1My00NzI2LTg1ZTQtZGI0MTg5MzYwY2UwMS0xNzk3NTI1NjE2NTkzMC0wMTI0Y2YyODhjNGMxMDk4YzBmMTAiLCJfX3V6bWYiOiI3ZjkwMDA2OGFjZmVkNS01NDYxLTQxNTYtODlhNS0wODJjOWRmN2IxNmMxLTE3OTc1MjU2MTY1OTMwLTAwNTdhZDJhN2Y2M2UyODhmNzgxMCIsInJkIjoiY2FpeGEuZ292LmJyIn0="
     },
     {
       "url": "https://www.gov.br/pt-br/servicos/emitir-certidao-de-regularidade-fiscal-perante-a-fazenda-nacional",
@@ -371,10 +371,40 @@
       "finalUrl": "https://solucoes.receita.fazenda.gov.br/Servicos/certidaointernet/PJ/Emitir"
     },
     {
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/publicada-lei-que-institui-imposto-para-big-techs",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-reduz-de-14-para-07-previsao-de-crescimento-do-pib-em-2027",
       "status": "online",
       "code": 200,
-      "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/publicada-lei-que-institui-imposto-para-big-techs"
+      "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-reduz-de-14-para-07-previsao-de-crescimento-do-pib-em-2027"
+    },
+    {
+      "url": "https://cfc.org.br/noticias/destinacao-do-imposto-de-renda-pode-transformar-vidas-sem-custos-adicionais-para-empresas/",
+      "status": "online",
+      "code": 200,
+      "finalUrl": "https://cfc.org.br/noticias/destinacao-do-imposto-de-renda-pode-transformar-vidas-sem-custos-adicionais-para-empresas/"
+    },
+    {
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/marcio-pochmann-defende-criacao-de-big-tech-publica-brasileira",
+      "status": "online",
+      "code": 200,
+      "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/marcio-pochmann-defende-criacao-de-big-tech-publica-brasileira"
+    },
+    {
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/plano-para-brb-preve-repasse-de-divida-de-r-24-bi-ao-distrito-federal",
+      "status": "online",
+      "code": 200,
+      "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/plano-para-brb-preve-repasse-de-divida-de-r-24-bi-ao-distrito-federal"
+    },
+    {
+      "url": "https://cfc.org.br/noticias/voce-sabe-quando-deve-comunicar-uma-operacao-ao-coaf/",
+      "status": "online",
+      "code": 200,
+      "finalUrl": "https://cfc.org.br/noticias/voce-sabe-quando-deve-comunicar-uma-operacao-ao-coaf/"
+    },
+    {
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/acervo-da-biblioteca-nacional-sera-usado-para-criar-ia-brasileira",
+      "status": "online",
+      "code": 200,
+      "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/acervo-da-biblioteca-nacional-sera-usado-para-criar-ia-brasileira"
     },
     {
       "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-criou-56-milhoes-de-empregos-com-carteira-desde-2023-diz-mte",
@@ -383,16 +413,16 @@
       "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-criou-56-milhoes-de-empregos-com-carteira-desde-2023-diz-mte"
     },
     {
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ebc-adota-medidas-para-implantar-escala-5x2-para-todos-os-empregados",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ibovespa-sobe-07-e-interrompe-sequencia-de-quatro-quedas",
       "status": "online",
       "code": 200,
-      "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ebc-adota-medidas-para-implantar-escala-5x2-para-todos-os-empregados"
+      "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ibovespa-sobe-07-e-interrompe-sequencia-de-quatro-quedas"
     },
     {
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/escala-5x2-veja-o-que-muda-partir-desta-quarta-feira",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/imposto-de-12-sobre-exportacao-de-petroleo-e-estendido-por-60-dias",
       "status": "online",
       "code": 200,
-      "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/escala-5x2-veja-o-que-muda-partir-desta-quarta-feira"
+      "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/imposto-de-12-sobre-exportacao-de-petroleo-e-estendido-por-60-dias"
     },
     {
       "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/luiz-marinho-critica-resistencia-empresarial-reducao-da-jornada",
@@ -401,28 +431,22 @@
       "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/luiz-marinho-critica-resistencia-empresarial-reducao-da-jornada"
     },
     {
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/um-dia-da-mudanca-mais-da-metade-de-acordos-preve-escala-5x2",
+      "url": "https://cfc.org.br/noticias/rbc-n-o-282-apresenta-os-desafios-da-transformacao-digital-na-contabilidade/",
       "status": "online",
       "code": 200,
-      "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/um-dia-da-mudanca-mais-da-metade-de-acordos-preve-escala-5x2"
+      "finalUrl": "https://cfc.org.br/noticias/rbc-n-o-282-apresenta-os-desafios-da-transformacao-digital-na-contabilidade/"
     },
     {
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bolsa-volta-cair-e-fecha-no-menor-nivel-desde-janeiro",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/tarifas-de-preservativos-femininos-e-simuladores-medicos-sao-zeradas",
       "status": "online",
       "code": 200,
-      "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bolsa-volta-cair-e-fecha-no-menor-nivel-desde-janeiro"
+      "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/tarifas-de-preservativos-femininos-e-simuladores-medicos-sao-zeradas"
     },
     {
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/minha-casa-minha-vida-soma-29-milhoes-de-moradias-contratadas",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/viamobilidade-tem-sete-dias-para-se-pronunciar-sobre-processos",
       "status": "online",
       "code": 200,
-      "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/minha-casa-minha-vida-soma-29-milhoes-de-moradias-contratadas"
-    },
-    {
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mudanca-aprovada-no-congresso-pode-cortar-300-mil-vagas-do-senai",
-      "status": "online",
-      "code": 200,
-      "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mudanca-aprovada-no-congresso-pode-cortar-300-mil-vagas-do-senai"
+      "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/viamobilidade-tem-sete-dias-para-se-pronunciar-sobre-processos"
     },
     {
       "url": "https://cfc.org.br/noticias/prazo-para-recursos-contra-o-gabarito-preliminar-do-3o-exame-de-suficiencia-de-2026-segue-ate-quinta-feira-17/",
@@ -435,12 +459,6 @@
       "status": "online",
       "code": 200,
       "finalUrl": "https://cfc.org.br/noticias/presidente-do-cfc-aborda-qualidade-do-gasto-publico-em-artigo-publicado-no-congresso-em-foco/"
-    },
-    {
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/tempo-medio-de-espera-do-inss-cai-para-21-dias-em-dezembro",
-      "status": "online",
-      "code": 200,
-      "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/tempo-medio-de-espera-do-inss-cai-para-21-dias-em-dezembro"
     },
     {
       "url": "https://cfc.org.br/noticias/conselhao-faz-balanco-de-2026-e-debate-prioridades-para-2027/",
@@ -473,24 +491,6 @@
       "finalUrl": "https://cfc.org.br/noticias/celebracao-dos-80-anos-do-sistema-cfc-crcs-reune-liderancas-e-homenageia-personalidades-da-contabilidade-brasileira/"
     },
     {
-      "url": "https://cfc.org.br/noticias/cfc-celebra-80-anos-com-reconhecimento-a-pesquisa-cientifica-e-valorizacao-de-autores-da-contabilidade-brasileira/",
-      "status": "online",
-      "code": 200,
-      "finalUrl": "https://cfc.org.br/noticias/cfc-celebra-80-anos-com-reconhecimento-a-pesquisa-cientifica-e-valorizacao-de-autores-da-contabilidade-brasileira/"
-    },
-    {
-      "url": "https://cfc.org.br/noticias/no-senado-presidente-do-cfc-defende-qualidade-do-gasto-publico-e-protagonismo-da-contabilidade-nas-decisoes-do-pais/",
-      "status": "online",
-      "code": 200,
-      "finalUrl": "https://cfc.org.br/noticias/no-senado-presidente-do-cfc-defende-qualidade-do-gasto-publico-e-protagonismo-da-contabilidade-nas-decisoes-do-pais/"
-    },
-    {
-      "url": "https://cfc.org.br/noticias/rbc-estabelece-limitacoes-para-uso-da-ia-e-define-prioridades-para-2027/",
-      "status": "online",
-      "code": 200,
-      "finalUrl": "https://cfc.org.br/noticias/rbc-estabelece-limitacoes-para-uso-da-ia-e-define-prioridades-para-2027/"
-    },
-    {
       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/cadastros/cnpj",
       "status": "alerta",
       "code": 404,
@@ -516,9 +516,9 @@
     },
     {
       "url": "https://www.gov.br/empresas-e-negocios/pt-br/empreendedor",
-      "status": "erro",
-      "code": 0,
-      "message": "fetch failed"
+      "status": "online",
+      "code": 200,
+      "finalUrl": "https://www.gov.br/empresas-e-negocios/pt-br/empreendedor"
     },
     {
       "url": "https://www8.receita.fazenda.gov.br/SimplesNacional/",
