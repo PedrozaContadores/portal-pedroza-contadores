@@ -1,8 +1,8 @@
 {
-  "checkedAt": "2026-12-17T16:42:33.623Z",
+  "checkedAt": "2026-12-18T16:21:04.929Z",
   "total": 100,
-  "online": 75,
-  "alerts": 25,
+  "online": 73,
+  "alerts": 27,
   "results": [
     {
       "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
@@ -150,9 +150,9 @@
     },
     {
       "url": "https://consulta-crf.caixa.gov.br/consultacrf/pages/consultaEmpregador.jsf",
-      "status": "online",
-      "code": 200,
-      "finalUrl": "https://validate.perfdrive.com/6bb2ea3dcea195872004d4a1d1c35bcf/?ssa=eff9bf20-4d0a-4f90-9ea4-ce98132cad49&ssb=81658257504&ssc=https%3A%2F%2Fconsulta-crf.caixa.gov.br%2Fconsultacrf%2Fpages%2FconsultaEmpregador.jsf&ssi=73cd6c01-c1w7-4e65-ad88-787772029bbb&ssk=botmanager_support@radware.com&ssm=42953332919887261102132030803856&ssn=6c0afe1cb2ed19d61596060d99607f1e017068acfed5-5461-4156-87b42a&sso=1de5a9a5-082c9df7b16caa1b210fe18040001f3d30baa4590a2dc2cd&ssp=97784603741797525809179756781312820&ssq=62222712561634144336725616816806380712799&ssr=NC4xNTQuMjcuNjY=&sst=Portal-Pedroza-CAA/2.0.0&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwYTRlMTZlYzAtMTA1My00NzI2LTg1ZTQtZGI0MTg5MzYwY2UwMS0xNzk3NTI1NjE2NTkzMC0wMTI0Y2YyODhjNGMxMDk4YzBmMTAiLCJfX3V6bWYiOiI3ZjkwMDA2OGFjZmVkNS01NDYxLTQxNTYtODlhNS0wODJjOWRmN2IxNmMxLTE3OTc1MjU2MTY1OTMwLTAwNTdhZDJhN2Y2M2UyODhmNzgxMCIsInJkIjoiY2FpeGEuZ292LmJyIn0="
+      "status": "erro",
+      "code": 0,
+      "message": "fetch failed"
     },
     {
       "url": "https://www.gov.br/pt-br/servicos/emitir-certidao-de-regularidade-fiscal-perante-a-fazenda-nacional",
@@ -342,9 +342,9 @@
     },
     {
       "url": "https://www.gov.br/receitafederal/simples",
-      "status": "online",
-      "code": 200,
-      "finalUrl": "https://www8.receita.fazenda.gov.br/simplesnacional/"
+      "status": "erro",
+      "code": 0,
+      "message": "fetch failed"
     },
     {
       "url": "https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/download/sped/efdc",
@@ -371,10 +371,52 @@
       "finalUrl": "https://solucoes.receita.fazenda.gov.br/Servicos/certidaointernet/PJ/Emitir"
     },
     {
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-reduz-de-14-para-07-previsao-de-crescimento-do-pib-em-2027",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/arrecadacao-federal-bate-recorde-de-r-2539-bilhoes-em-novembro",
       "status": "online",
       "code": 200,
-      "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-reduz-de-14-para-07-previsao-de-crescimento-do-pib-em-2027"
+      "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/arrecadacao-federal-bate-recorde-de-r-2539-bilhoes-em-novembro"
+    },
+    {
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/contas-externas-tem-deficit-de-us-44-bilhoes-em-novembro",
+      "status": "online",
+      "code": 200,
+      "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/contas-externas-tem-deficit-de-us-44-bilhoes-em-novembro"
+    },
+    {
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/empresas-tem-ate-esta-sexta-para-pagar-segunda-parcela-do-13o",
+      "status": "online",
+      "code": 200,
+      "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/empresas-tem-ate-esta-sexta-para-pagar-segunda-parcela-do-13o"
+    },
+    {
+      "url": "https://cfc.org.br/noticias/exame-de-suficiencia-tera-tres-edicoes-em-2027/",
+      "status": "online",
+      "code": 200,
+      "finalUrl": "https://cfc.org.br/noticias/exame-de-suficiencia-tera-tres-edicoes-em-2027/"
+    },
+    {
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/salario-minimo-deve-chegar-r-1743-em-2027",
+      "status": "online",
+      "code": 200,
+      "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/salario-minimo-deve-chegar-r-1743-em-2027"
+    },
+    {
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brb-continuara-publico-apos-acordo-para-enfrentar-crise-diz-celina",
+      "status": "online",
+      "code": 200,
+      "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brb-continuara-publico-apos-acordo-para-enfrentar-crise-diz-celina"
+    },
+    {
+      "url": "https://cfc.org.br/noticias/cfc-divulgara-resultado-final-do-eqt-2-2026-no-dia-22-de-dezembro/",
+      "status": "online",
+      "code": 200,
+      "finalUrl": "https://cfc.org.br/noticias/cfc-divulgara-resultado-final-do-eqt-2-2026-no-dia-22-de-dezembro/"
+    },
+    {
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/conselho-do-fgts-eleva-limite-e-reduz-juros-do-minha-casa-minha-vida",
+      "status": "online",
+      "code": 200,
+      "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/conselho-do-fgts-eleva-limite-e-reduz-juros-do-minha-casa-minha-vida"
     },
     {
       "url": "https://cfc.org.br/noticias/destinacao-do-imposto-de-renda-pode-transformar-vidas-sem-custos-adicionais-para-empresas/",
@@ -383,16 +425,34 @@
       "finalUrl": "https://cfc.org.br/noticias/destinacao-do-imposto-de-renda-pode-transformar-vidas-sem-custos-adicionais-para-empresas/"
     },
     {
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/marcio-pochmann-defende-criacao-de-big-tech-publica-brasileira",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/durigan-elogia-decisao-da-omc-sobre-tarifas-dos-eua-ao-brasil",
       "status": "online",
       "code": 200,
-      "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/marcio-pochmann-defende-criacao-de-big-tech-publica-brasileira"
+      "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/durigan-elogia-decisao-da-omc-sobre-tarifas-dos-eua-ao-brasil"
     },
     {
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/plano-para-brb-preve-repasse-de-divida-de-r-24-bi-ao-distrito-federal",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/fazenda-defende-limitar-verbas-indenizatorias-20-acima-do-teto",
       "status": "online",
       "code": 200,
-      "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/plano-para-brb-preve-repasse-de-divida-de-r-24-bi-ao-distrito-federal"
+      "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/fazenda-defende-limitar-verbas-indenizatorias-20-acima-do-teto"
+    },
+    {
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/inframerica-mantem-aeroporto-de-brasilia-em-leilao-sem-concorrentes",
+      "status": "online",
+      "code": 200,
+      "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/inframerica-mantem-aeroporto-de-brasilia-em-leilao-sem-concorrentes"
+    },
+    {
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ministro-da-fazenda-preve-deficit-de-ate-r-60-bi-nas-contas-de-2026",
+      "status": "online",
+      "code": 200,
+      "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ministro-da-fazenda-preve-deficit-de-ate-r-60-bi-nas-contas-de-2026"
+    },
+    {
+      "url": "https://cfc.org.br/noticias/ultimas-semanas-para-o-cumprimento-do-pepc/",
+      "status": "online",
+      "code": 200,
+      "finalUrl": "https://cfc.org.br/noticias/ultimas-semanas-para-o-cumprimento-do-pepc/"
     },
     {
       "url": "https://cfc.org.br/noticias/voce-sabe-quando-deve-comunicar-uma-operacao-ao-coaf/",
@@ -401,52 +461,10 @@
       "finalUrl": "https://cfc.org.br/noticias/voce-sabe-quando-deve-comunicar-uma-operacao-ao-coaf/"
     },
     {
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/acervo-da-biblioteca-nacional-sera-usado-para-criar-ia-brasileira",
-      "status": "online",
-      "code": 200,
-      "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/acervo-da-biblioteca-nacional-sera-usado-para-criar-ia-brasileira"
-    },
-    {
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-criou-56-milhoes-de-empregos-com-carteira-desde-2023-diz-mte",
-      "status": "online",
-      "code": 200,
-      "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-criou-56-milhoes-de-empregos-com-carteira-desde-2023-diz-mte"
-    },
-    {
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ibovespa-sobe-07-e-interrompe-sequencia-de-quatro-quedas",
-      "status": "online",
-      "code": 200,
-      "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ibovespa-sobe-07-e-interrompe-sequencia-de-quatro-quedas"
-    },
-    {
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/imposto-de-12-sobre-exportacao-de-petroleo-e-estendido-por-60-dias",
-      "status": "online",
-      "code": 200,
-      "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/imposto-de-12-sobre-exportacao-de-petroleo-e-estendido-por-60-dias"
-    },
-    {
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/luiz-marinho-critica-resistencia-empresarial-reducao-da-jornada",
-      "status": "online",
-      "code": 200,
-      "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/luiz-marinho-critica-resistencia-empresarial-reducao-da-jornada"
-    },
-    {
       "url": "https://cfc.org.br/noticias/rbc-n-o-282-apresenta-os-desafios-da-transformacao-digital-na-contabilidade/",
       "status": "online",
       "code": 200,
       "finalUrl": "https://cfc.org.br/noticias/rbc-n-o-282-apresenta-os-desafios-da-transformacao-digital-na-contabilidade/"
-    },
-    {
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/tarifas-de-preservativos-femininos-e-simuladores-medicos-sao-zeradas",
-      "status": "online",
-      "code": 200,
-      "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/tarifas-de-preservativos-femininos-e-simuladores-medicos-sao-zeradas"
-    },
-    {
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/viamobilidade-tem-sete-dias-para-se-pronunciar-sobre-processos",
-      "status": "online",
-      "code": 200,
-      "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/viamobilidade-tem-sete-dias-para-se-pronunciar-sobre-processos"
     },
     {
       "url": "https://cfc.org.br/noticias/prazo-para-recursos-contra-o-gabarito-preliminar-do-3o-exame-de-suficiencia-de-2026-segue-ate-quinta-feira-17/",
@@ -471,24 +489,6 @@
       "status": "online",
       "code": 200,
       "finalUrl": "https://cfc.org.br/noticias/gabarito-preliminar-do-3o-exame-de-suficiencia-de-2026-ja-esta-disponivel/"
-    },
-    {
-      "url": "https://cfc.org.br/noticias/joaquim-bezerra-e-reeleito-por-aclamacao-para-a-coordenacao-do-forum-dos-conselhos-federais-de-profissoes-regulamentadas/",
-      "status": "online",
-      "code": 200,
-      "finalUrl": "https://cfc.org.br/noticias/joaquim-bezerra-e-reeleito-por-aclamacao-para-a-coordenacao-do-forum-dos-conselhos-federais-de-profissoes-regulamentadas/"
-    },
-    {
-      "url": "https://cfc.org.br/noticias/3o-exame-de-suficiencia/",
-      "status": "online",
-      "code": 200,
-      "finalUrl": "https://cfc.org.br/noticias/3o-exame-de-suficiencia/"
-    },
-    {
-      "url": "https://cfc.org.br/noticias/celebracao-dos-80-anos-do-sistema-cfc-crcs-reune-liderancas-e-homenageia-personalidades-da-contabilidade-brasileira/",
-      "status": "online",
-      "code": 200,
-      "finalUrl": "https://cfc.org.br/noticias/celebracao-dos-80-anos-do-sistema-cfc-crcs-reune-liderancas-e-homenageia-personalidades-da-contabilidade-brasileira/"
     },
     {
       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/cadastros/cnpj",
