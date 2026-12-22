@@ -1,8 +1,8 @@
 {
-  "checkedAt": "2026-12-21T19:53:58.192Z",
+  "checkedAt": "2026-12-22T17:37:14.838Z",
   "total": 100,
-  "online": 68,
-  "alerts": 32,
+  "online": 71,
+  "alerts": 29,
   "results": [
     {
       "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
@@ -126,15 +126,15 @@
     },
     {
       "url": "https://dief.rio.rj.gov.br/dief/asp/issdpni/default.asp",
-      "status": "erro",
-      "code": 0,
-      "message": "fetch failed"
+      "status": "online",
+      "code": 200,
+      "finalUrl": "https://dief.rio.rj.gov.br/dief/asp/issdpni/default.asp"
     },
     {
       "url": "https://daminternet.rio.rj.gov.br/",
-      "status": "erro",
-      "code": 0,
-      "message": "fetch failed"
+      "status": "online",
+      "code": 200,
+      "finalUrl": "https://daminternet.rio.rj.gov.br/"
     },
     {
       "url": "https://cndt-certidao.tst.jus.br/inicio.faces",
@@ -181,7 +181,7 @@
     {
       "url": "https://filia-consulta.tse.jus.br/",
       "status": "alerta",
-      "code": 403,
+      "code": 503,
       "finalUrl": "https://filia-consulta.tse.jus.br/"
     },
     {
@@ -270,15 +270,15 @@
     },
     {
       "url": "https://notacarioca.rio.gov.br/",
-      "status": "erro",
-      "code": 0,
-      "message": "fetch failed"
+      "status": "online",
+      "code": 200,
+      "finalUrl": "https://notacarioca.rio.gov.br/"
     },
     {
       "url": "https://www.rio.rj.gov.br/web/smf/iss",
-      "status": "erro",
-      "code": 0,
-      "message": "fetch failed"
+      "status": "online",
+      "code": 200,
+      "finalUrl": "https://www.rio.rj.gov.br/web/smf/iss"
     },
     {
       "url": "https://www.gov.br/esocial/pt-br",
@@ -342,9 +342,9 @@
     },
     {
       "url": "https://www.gov.br/receitafederal/simples",
-      "status": "online",
-      "code": 200,
-      "finalUrl": "https://www8.receita.fazenda.gov.br/simplesnacional/"
+      "status": "erro",
+      "code": 0,
+      "message": "fetch failed"
     },
     {
       "url": "https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/download/sped/efdc",
@@ -371,6 +371,18 @@
       "finalUrl": "https://solucoes.receita.fazenda.gov.br/Servicos/certidaointernet/PJ/Emitir"
     },
     {
+      "url": "https://cfc.org.br/noticias/stf-admite-cfc-e-fenacon-em-acao-sobre-a-reforma-tributaria/",
+      "status": "online",
+      "code": 200,
+      "finalUrl": "https://cfc.org.br/noticias/stf-admite-cfc-e-fenacon-em-acao-sobre-a-reforma-tributaria/"
+    },
+    {
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/receita-abre-consulta-lote-da-malha-fina-do-imposto-de-renda",
+      "status": "online",
+      "code": 200,
+      "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/receita-abre-consulta-lote-da-malha-fina-do-imposto-de-renda"
+    },
+    {
       "url": "https://cfc.org.br/noticias/comunicado-recesso-de-fim-de-ano-3/",
       "status": "online",
       "code": 200,
@@ -389,6 +401,12 @@
       "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pix-bate-recorde-e-supera-331-milhoes-de-transacoes-em-um-dia"
     },
     {
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/sumula-do-stf-vai-barrar-pautas-bomba-em-todas-esferas",
+      "status": "online",
+      "code": 200,
+      "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/sumula-do-stf-vai-barrar-pautas-bomba-em-todas-esferas"
+    },
+    {
       "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/toffoli-homologa-acordo-que-adia-reforma-tributaria-em-dois-meses",
       "status": "online",
       "code": 200,
@@ -399,12 +417,6 @@
       "status": "online",
       "code": 200,
       "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/maioria-dos-consumidor-deixa-compras-de-natal-para-ultima-semana"
-    },
-    {
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/aeroportos-do-pais-devem-receber-85-milhoes-de-passageiros-ate-51",
-      "status": "online",
-      "code": 200,
-      "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/aeroportos-do-pais-devem-receber-85-milhoes-de-passageiros-ate-51"
     },
     {
       "url": "https://cfc.org.br/noticias/cfc-e-fenacon-reforcam-articulacao-institucional-e-apoiam-extensao-de-prazo-na-implementacao-da-reforma-tributaria/",
@@ -455,12 +467,6 @@
       "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/turistas-estrangeiros-gastam-recorde-de-r-555-bi-no-brasil-em-2026"
     },
     {
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/wi-fi-brasil-leva-internet-2845-municipios-e-amplia-acesso-saude",
-      "status": "online",
-      "code": 200,
-      "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/wi-fi-brasil-leva-internet-2845-municipios-e-amplia-acesso-saude"
-    },
-    {
       "url": "https://cfc.org.br/noticias/cfc-cria-grupos-de-trabalho-voltados-as-normas-de-contabilidade-e-de-sustentabilidade/",
       "status": "online",
       "code": 200,
@@ -479,12 +485,6 @@
       "finalUrl": "https://cfc.org.br/noticias/cfc-divulgara-resultado-final-do-eqt-2-2026-no-dia-22-de-dezembro/"
     },
     {
-      "url": "https://cfc.org.br/noticias/destinacao-do-imposto-de-renda-pode-transformar-vidas-sem-custos-adicionais-para-empresas/",
-      "status": "online",
-      "code": 200,
-      "finalUrl": "https://cfc.org.br/noticias/destinacao-do-imposto-de-renda-pode-transformar-vidas-sem-custos-adicionais-para-empresas/"
-    },
-    {
       "url": "https://cfc.org.br/noticias/ultimas-semanas-para-o-cumprimento-do-pepc/",
       "status": "online",
       "code": 200,
@@ -492,9 +492,9 @@
     },
     {
       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/cadastros/cnpj",
-      "status": "alerta",
-      "code": 404,
-      "finalUrl": "https://www.gov.br/receitafederal/pt-br/assuntos/cadastros/cnpj"
+      "status": "erro",
+      "code": 0,
+      "message": "fetch failed"
     },
     {
       "url": "https://www.gov.br/empresas-e-negocios/pt-br/redesim",
@@ -528,9 +528,9 @@
     },
     {
       "url": "https://carioca.rio/",
-      "status": "erro",
-      "code": 0,
-      "message": "fetch failed"
+      "status": "online",
+      "code": 200,
+      "finalUrl": "https://carioca.rio/"
     },
     {
       "url": "https://portal.fazenda.rj.gov.br/",
@@ -540,15 +540,15 @@
     },
     {
       "url": "https://sd.maisemprego.mte.gov.br/sdweb/empregadorweb/index.jsf",
-      "status": "online",
-      "code": 200,
-      "finalUrl": "https://sd.maisemprego.mte.gov.br/sdweb/empregadorweb/index.jsf"
+      "status": "erro",
+      "code": 0,
+      "message": "fetch failed"
     },
     {
       "url": "https://www.gov.br/trabalho-e-emprego/pt-br/servicos/empregador/fgtsdigital",
-      "status": "online",
-      "code": 200,
-      "finalUrl": "https://www.gov.br/trabalho-e-emprego/pt-br/servicos/empregador/fgtsdigital"
+      "status": "erro",
+      "code": 0,
+      "message": "fetch failed"
     },
     {
       "url": "https://www.gov.br/trabalho-e-emprego/pt-br",
@@ -600,9 +600,9 @@
     },
     {
       "url": "https://prefeitura.rio/",
-      "status": "erro",
-      "code": 0,
-      "message": "fetch failed"
+      "status": "online",
+      "code": 200,
+      "finalUrl": "https://prefeitura.rio/"
     }
   ]
 }
