@@ -2,6 +2,67 @@
   "version": 1,
   "entries": [
     {
+      "id": "2026-12-23T17:24:02.210Z-a39eb5c971",
+      "version": "2.0.0",
+      "startedAt": "2026-12-23T17:24:02.210Z",
+      "finishedAt": "2026-12-23T17:27:01.508Z",
+      "status": "concluido-com-alertas",
+      "changes": [
+        "biblioteca-tributaria",
+        "certidoes",
+        "obrigacoes",
+        "noticias",
+        "tabelas"
+      ],
+      "datasets": {
+        "biblioteca-tributaria": {
+          "hash": "5eaefc031d463bd072a163ef5ec50d9877e97d1094908e10ab46dfef261dacc4",
+          "items": 17,
+          "available": true
+        },
+        "agenda-tributaria": {
+          "hash": null,
+          "items": 0,
+          "available": false
+        },
+        "certidoes": {
+          "hash": "e0c9466f4fcdaa04b349c364133e2875b2b2e7e41cb7c377265980d52a1a8e88",
+          "items": 20,
+          "available": true
+        },
+        "obrigacoes": {
+          "hash": "c5e9a330e6b9d9f3607c8a414f42b286d2967aa88fe8e2a030f8731dbead88ba",
+          "items": 24,
+          "available": true
+        },
+        "conteudo-fiscal": {
+          "hash": "eac3440d489b92e68c8abf22264cc5fb2be6b16be76db9abdf4f427424102aef",
+          "items": 12,
+          "available": true
+        },
+        "noticias": {
+          "hash": "415b33508e687a92959d67b589360a77ad8a2ea43023db7ad4ed289485130788",
+          "items": 23,
+          "available": true
+        },
+        "formularios": {
+          "hash": "b665d964d5dd0f1a62e89f779fb6f7fae8e5cff68dd5aa45dbac311dcccf5919",
+          "items": 14,
+          "available": true
+        },
+        "tabelas": {
+          "hash": "e14c1eaca8ee2ff3bf85e05c1172ca4a85bb16e04ab7ac6d92f9d93c1865aaa7",
+          "items": 15,
+          "available": true
+        },
+        "pesquisa-global": {
+          "hash": "c640aec37a119897ba5554394922835bbba9274039aaee8c6e38845e4deed817",
+          "items": 125,
+          "available": true
+        }
+      }
+    },
+    {
       "id": "2026-12-22T17:34:36.850Z-8ab89d142f",
       "version": "2.0.0",
       "startedAt": "2026-12-22T17:34:36.850Z",
