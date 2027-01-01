@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-31T17:58:56.264Z",
+  "checkedAt": "2027-01-01T18:19:26.599Z",
   "total": 100,
   "online": 73,
   "alerts": 27,
@@ -152,7 +152,7 @@
       "url": "https://consulta-crf.caixa.gov.br/consultacrf/pages/consultaEmpregador.jsf",
       "status": "online",
       "code": 200,
-      "finalUrl": "https://validate.perfdrive.com/6bb2ea3dcea195872004d4a1d1c35bcf/?ssa=4d8aa469-e01a-4982-9cbd-00d13153f796&ssb=11453220392&ssc=https%3A%2F%2Fconsulta-crf.caixa.gov.br%2Fconsultacrf%2Fpages%2FconsultaEmpregador.jsf&ssi=7f77b4a4-c1w7-4248-baf7-934ec5651735&ssk=botmanager_support@radware.com&ssm=36476412498777929104184619626132&ssn=ee704aebc8f1297554d634c6a756f8103377accaac2a-d2bf-4957-8cce90&sso=e2bea18c-1c303d8d47847334471db2f881a6eb4955ff6ac0f28b6b0b&ssp=56334445291798751796179873692592449&ssq=61454383980145709947739801406780175699741&ssr=NTIuMTY1LjEwMS4yMQ==&sst=Portal-Pedroza-CAA/2.0.0&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDBhY2NhYWMyYS1kMmJmLTQ5NTctODE4Yy0xYzMwM2Q4ZDQ3ODQxLTE3OTg3Mzk4MDE0ODkwLTAwNmU2ZTk2NjE0MGYwYmI4MTYxMCIsInJkIjoiY2FpeGEuZ292LmJyIiwidXpteCI6IjdmYzAwMDZlNzA3ZTAwLTRlYzctNDMyOS05NTBhLTI2ZWIyYTQwNmQ5NDEtMTc5ODczOTgwMTQ4OTAtMDE0NmEwYzQ1YmNiZDIwOTRhYTEwIn0="
+      "finalUrl": "https://validate.perfdrive.com/6bb2ea3dcea195872004d4a1d1c35bcf/?ssa=09f0bf2b-de82-479c-b471-75c4f2e64e33&ssb=11469245625&ssc=https%3A%2F%2Fconsulta-crf.caixa.gov.br%2Fconsultacrf%2Fpages%2FconsultaEmpregador.jsf&ssi=c51de69f-c1w7-4a7b-b1a7-2902f01c6619&ssk=botmanager_support@radware.com&ssm=66626451634488872103185995702906&ssn=6115e601e18113060113bcb70f1b5f1a74eb80a11dc5-7260-4a48-99b86c&sso=59105fb4-494c156252fe39f1e0bb6b61ef60491573d202856240fae7&ssp=00428377751798831253179885326171126&ssq=21787012743407652013827434037611863935834&ssr=MjAuMTg2LjIzOS40NQ==&sst=Portal-Pedroza-CAA/2.0.0&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDA4MGExMWRjNS03MjYwLTRhNDgtOWZiNC00OTRjMTU2MjUyZmUxLTE3OTg4Mjc0MzQwMTMwLTAwNjBjZDUxYjE4NGEyMjAxNzkxMCIsInJkIjoiY2FpeGEuZ292LmJyIiwidXpteCI6IjdmYzAwMGE2MWQxNjM3LWEyNWItNDk5Ni04ODQyLWMwZGRhNGNmODQ2MjEtMTc5ODgyNzQzNDAxMzAtMDE0YzBmYTM0ZDE1NTA0N2RhZjEwIn0="
     },
     {
       "url": "https://www.gov.br/pt-br/servicos/emitir-certidao-de-regularidade-fiscal-perante-a-fazenda-nacional",
@@ -371,10 +371,40 @@
       "finalUrl": "https://solucoes.receita.fazenda.gov.br/Servicos/certidaointernet/PJ/Emitir"
     },
     {
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-alerta-que-tarifa-de-10-sobre-aeronaves-prejudica-eua",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/cartoes-de-credito-terao-novas-regras-partir-de-janeiro",
       "status": "online",
       "code": 200,
-      "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-alerta-que-tarifa-de-10-sobre-aeronaves-prejudica-eua"
+      "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/cartoes-de-credito-terao-novas-regras-partir-de-janeiro"
+    },
+    {
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pacote-fiscal-veja-mudancas-que-comecam-valer-nesta-sexta-feira",
+      "status": "online",
+      "code": 200,
+      "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pacote-fiscal-veja-mudancas-que-comecam-valer-nesta-sexta-feira"
+    },
+    {
+      "url": "https://cfc.org.br/noticias/prazo-para-envio-da-declaracao-de-nao-ocorrencia-ao-cfc-vai-de-1o-a-31-de-janeiro/",
+      "status": "online",
+      "code": 200,
+      "finalUrl": "https://cfc.org.br/noticias/prazo-para-envio-da-declaracao-de-nao-ocorrencia-ao-cfc-vai-de-1o-a-31-de-janeiro/"
+    },
+    {
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2027-01/salario-minimo-de-r-1743-passa-valer-nesta-sexta",
+      "status": "online",
+      "code": 200,
+      "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2027-01/salario-minimo-de-r-1743-passa-valer-nesta-sexta"
+    },
+    {
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/salario-paternidade-pode-ser-pedido-partir-desta-sexta-entenda",
+      "status": "online",
+      "code": 200,
+      "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/salario-paternidade-pode-ser-pedido-partir-desta-sexta-entenda"
+    },
+    {
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/anac-prorroga-prazo-para-obras-no-aeroporto-de-fernando-de-noronha",
+      "status": "online",
+      "code": 200,
+      "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/anac-prorroga-prazo-para-obras-no-aeroporto-de-fernando-de-noronha"
     },
     {
       "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/cmn-reduz-juros-para-parte-de-familias-do-minha-casa-minha-vida",
@@ -401,40 +431,16 @@
       "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ons-prepara-novas-medidas-para-controlar-excedente-de-energia"
     },
     {
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/prazo-para-exigencia-de-biometria-em-beneficios-sociais-e-ampliado",
+      "status": "online",
+      "code": 200,
+      "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/prazo-para-exigencia-de-biometria-em-beneficios-sociais-e-ampliado"
+    },
+    {
       "url": "https://cfc.org.br/noticias/receita-federal-e-cfc-disponibilizam-perguntas-e-respostas-sobre-a-reforma-tributaria-com-apoio-de-inteligencia-artificial/",
       "status": "online",
       "code": 200,
       "finalUrl": "https://cfc.org.br/noticias/receita-federal-e-cfc-disponibilizam-perguntas-e-respostas-sobre-a-reforma-tributaria-com-apoio-de-inteligencia-artificial/"
-    },
-    {
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-abre-concurso-e-adota-medida-que-amplia-participacao-feminina",
-      "status": "online",
-      "code": 200,
-      "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-abre-concurso-e-adota-medida-que-amplia-participacao-feminina"
-    },
-    {
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/divida-publica-federal-sobre-182-em-novembro-e-vai-r-967-tri",
-      "status": "online",
-      "code": 200,
-      "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/divida-publica-federal-sobre-182-em-novembro-e-vai-r-967-tri"
-    },
-    {
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/lei-antidesmatamento-da-uniao-europeia-entra-em-vigor-e-afeta-brasil",
-      "status": "online",
-      "code": 200,
-      "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/lei-antidesmatamento-da-uniao-europeia-entra-em-vigor-e-afeta-brasil"
-    },
-    {
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/marinho-cenario-externo-e-tarifaco-dos-eua-afetaram-emprego-no-brasil",
-      "status": "online",
-      "code": 200,
-      "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/marinho-cenario-externo-e-tarifaco-dos-eua-afetaram-emprego-no-brasil"
-    },
-    {
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/nova-mp-nao-vale-para-mega-da-virada-e-premio-continua-em-r-1-bilhao",
-      "status": "online",
-      "code": 200,
-      "finalUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/nova-mp-nao-vale-para-mega-da-virada-e-premio-continua-em-r-1-bilhao"
     },
     {
       "url": "https://cfc.org.br/noticias/exame-de-suficiencia-2027-inclua-a-conquista-do-registro-profissional-nos-seus-planos-para-o-proximo-ano/",
@@ -483,12 +489,6 @@
       "status": "online",
       "code": 200,
       "finalUrl": "https://cfc.org.br/noticias/cfc-e-fenacon-reforcam-articulacao-institucional-e-apoiam-extensao-de-prazo-na-implementacao-da-reforma-tributaria/"
-    },
-    {
-      "url": "https://cfc.org.br/noticias/prestacao-de-contas-do-pepc-referente-a-2026-sera-realizada-em-fevereiro-de-2027/",
-      "status": "online",
-      "code": 200,
-      "finalUrl": "https://cfc.org.br/noticias/prestacao-de-contas-do-pepc-referente-a-2026-sera-realizada-em-fevereiro-de-2027/"
     },
     {
       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/cadastros/cnpj",
